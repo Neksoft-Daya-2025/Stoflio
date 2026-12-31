@@ -1,0 +1,248 @@
+{
+  "header": {
+    "welcome_text": {
+      "value": "VICKY FASHION / CLOTHING FOR INDEPENDENT RETAILERS",
+      "type": "text"
+    },
+    "show_welcome": {
+      "value": true,
+      "type": "boolean"
+    },
+    "new_arrivals_label": {
+      "value": "New In",
+      "type": "text"
+    },
+    "retailer_label": {
+      "value": "For Retailers",
+      "type": "text"
+    },
+    "all_clothing_label": {
+      "value": "All Clothing",
+      "type": "text"
+    }
+  },
+  "hero": {
+    "slides": [
+      {
+        "heading": "The Winter\nEdit.",
+        "subtitle": "Discover the winter edit for independent boutiques. Thoughtful layers, effortless silhouettes.",
+        "eyebrow": "WINTER SALE / VICKY FASHION",
+        "desktop_image": "/images/enzo/editorial/winter-atelier-v1.webp",
+        "mobile_image": "/images/enzo/editorial/winter-atelier-v1-mobile.webp",
+        "alt_text": "Concept winter campaign with two models in wool outerwear",
+        "button_text": "Explore Winter Collection",
+        "destination_link": "",
+        "background_color": "#3a2a20",
+        "text_color": "#faf3e7",
+        "full_bleed": true,
+        "secondary_button_text": "",
+        "image_position": "70% center",
+        "category_slug": "outerwear"
+      },
+      {
+        "heading": "Layers to\nlive in.",
+        "subtitle": "Refined textures and everyday pieces for your next collection.",
+        "eyebrow": "NEW ARRIVALS / VICKY FASHION",
+        "desktop_image": "/images/enzo/editorial/knitwear-atelier-v1.webp",
+        "mobile_image": "/images/enzo/editorial/knitwear-atelier-v1-mobile.webp",
+        "alt_text": "Concept knitwear campaign in a warm stone atelier",
+        "button_text": "Explore Knitwear",
+        "destination_link": "",
+        "background_color": "#3a2a20",
+        "text_color": "#faf3e7",
+        "full_bleed": true,
+        "secondary_button_text": "",
+        "image_position": "70% center",
+        "category_slug": "knitwear"
+      },
+      {
+        "heading": "Considered.\nCollected.",
+        "subtitle": "A new perspective on coordinated dressing, selected for your store.",
+        "eyebrow": "EXCLUSIVELY FOR RETAILERS",
+        "desktop_image": "/images/enzo/editorial/tailored-edit-v1.webp",
+        "mobile_image": "/images/enzo/editorial/tailored-edit-v1-mobile.webp",
+        "alt_text": "Concept tailored clothing campaign with an olive co-ord set",
+        "button_text": "Explore the Collection",
+        "destination_link": "",
+        "background_color": "#3a2a20",
+        "text_color": "#faf3e7",
+        "full_bleed": true,
+        "secondary_button_text": "",
+        "image_position": "70% center",
+        "category_slug": "co-ord-sets"
+      }
+    ]
+  },
+  "footer": {
+    "description": {
+      "value": "Clothing collections for boutiques and independent retailers. Exclusively B2B.",
+      "type": "textarea"
+    },
+    "heading": {
+      "value": "Your next collection starts here.",
+      "type": "text"
+    },
+    "button_text": {
+      "value": "Explore the collection",
+      "type": "text"
+    },
+    "phone": {
+      "value": "",
+      "type": "text"
+    },
+    "email": {
+      "value": "",
+      "type": "text"
+    },
+    "newsletter_enabled": {
+      "value": true,
+      "type": "boolean"
+    },
+    "newsletter_heading": {
+      "value": "Keep your collection current",
+      "type": "text"
+    },
+    "newsletter_text": {
+      "value": "Subscribe for collection news and new arrivals.",
+      "type": "textarea"
+    },
+    "newsletter_button_text": {
+      "value": "Subscribe",
+      "type": "text"
+    }
+  },
+  "sale_products": {
+    "title": {
+      "value": "Winter Sale",
+      "type": "text"
+    },
+    "enabled": {
+      "value": true,
+      "type": "boolean"
+    }
+  },
+  "new_arrivals": {
+    "title": {
+      "value": "The Latest Edit",
+      "type": "text"
+    },
+    "enabled": {
+      "value": true,
+      "type": "boolean"
+    }
+  },
+  "retailer_section": {
+    "enabled": {
+      "value": true,
+      "type": "boolean"
+    },
+    "title": {
+      "value": "Your next collection\nstarts with a conversation.",
+      "type": "text"
+    },
+    "description": {
+      "value": "Tell us about your store and the pieces you are looking for. Discuss styles, size packs and wholesale terms with the Vicky Fashion team.",
+      "type": "textarea"
+    },
+    "button_text": {
+      "value": "Create your retailer account",
+      "type": "text"
+    },
+    "contact_button_text": {
+      "value": "Discuss Your Wholesale Order",
+      "type": "text"
+    },
+    "image": {
+      "value": "/images/enzo/editorial/tailored-edit-v1.webp",
+      "type": "image"
+    },
+    "image_alt_text": {
+      "value": "Concept tailored clothing collection",
+      "type": "text"
+    },
+    "eyebrow": {
+      "value": "A COLLECTION. A CONVERSATION.",
+      "type": "text"
+    }
+  },
+  "whatsapp_contact": {
+    "phone": {
+      "value": "",
+      "type": "text"
+    }
+  },
+  "collection_campaigns": {
+    "enabled": {
+      "value": true,
+      "type": "boolean"
+    },
+    "items": [
+      {
+        "heading": "The Winter Edit",
+        "text": "Considered layers. Timeless outerwear.",
+        "image": "/images/enzo/editorial/winter-atelier-v1-card.webp",
+        "image_alt_text": "Concept winter outerwear collection",
+        "button_text": "Explore Outerwear",
+        "destination_link": "",
+        "eyebrow": "THE SEASONAL EDIT",
+        "full_bleed": false,
+        "category_slug": "outerwear",
+        "image_has_text": false
+      },
+      {
+        "heading": "Soft by Nature",
+        "text": "Soft textures. Effortless everyday layers.",
+        "image": "/images/enzo/editorial/knitwear-atelier-v1-card.webp",
+        "image_alt_text": "Concept knitwear and soft tailoring collection",
+        "button_text": "Explore Knitwear",
+        "destination_link": "",
+        "eyebrow": "KNITWEAR & EVERYDAY PIECES",
+        "full_bleed": false,
+        "category_slug": "knitwear",
+        "image_has_text": false
+      }
+    ]
+  },
+  "retailer_services": {
+    "enabled": {
+      "value": true,
+      "type": "boolean"
+    },
+    "items": [
+      {
+        "heading": "CURATED COLLECTIONS",
+        "text": "Explore clothing for your boutique."
+      },
+      {
+        "heading": "SIZE & STYLE OPTIONS",
+        "text": "Review the details for each garment."
+      },
+      {
+        "heading": "RETAILER ACCOUNTS",
+        "text": "Keep your orders in one place."
+      },
+      {
+        "heading": "WHOLESALE CONVERSATIONS",
+        "text": "Discuss your next collection with us."
+      }
+    ]
+  },
+  "wholesale_contact": {
+    "enabled": {
+      "value": true,
+      "type": "boolean"
+    },
+    "heading": {
+      "value": "Buying for your boutique?",
+      "type": "text"
+    },
+    "description": {
+      "value": "Let us help you plan your next clothing collection.",
+      "type": "textarea"
+    },
+    "button_text": {
+      "value": "Talk to the Wholesale Team",
+      "type": "text"
+    }
+  }
+}

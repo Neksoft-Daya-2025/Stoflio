@@ -1,0 +1,43 @@
+import { LucideIcon } from 'lucide-react';
+
+export interface SharedData {
+    auth: {
+        user: {
+            id: number;
+            name: string;
+            email: string;
+            avatar?: string;
+            email_verified_at?: string | null;
+        } | null;
+    };
+    stores?: {
+        id: string;
+        name: string;
+        slug: string;
+        theme: string;
+    }[];
+}
+
+export interface NavItem {
+    title: string;
+    href?: string;
+    icon?: LucideIcon;
+    permission?: string;
+    activePaths?: string[];
+    children?: NavItem[];
+    target?: string;
+    group?: string;
+    defaultOpen?: boolean;
+}
+
+export interface BreadcrumbItem {
+    title: string;
+    href?: string;
+}
+
+export interface PageAction {
+    label: string;
+    icon: React.ReactNode;
+    variant: 'default' | 'destructive' | 'outline' | 'secondary' | 'ghost' | 'link';
+    onClick: () => void;
+}

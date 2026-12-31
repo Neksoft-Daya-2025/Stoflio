@@ -1,0 +1,1160 @@
+{
+  "product_guidance": {
+    "faq_text": "How do I choose a size?\nUse the Size chart on the product page. If you are between sizes, send us your measurements before ordering.\n\nCan I ask about lining, fabric opacity or what is included?\nContact us with the product name and we can confirm the details for that piece.\n\nCan I request a different length or a design change?\nShare the change you have in mind. Our team can confirm whether it is possible for that piece.\n\nCan I get my outfit by a specific date?\nSend us your delivery location and event date before ordering so we can check the options.",
+    "price_match_text": "",
+    "returns_text": "For questions about eligibility or how to request a return or exchange, see our Returns & Exchanges page or contact Bobby Suthar.",
+    "customization_text": "Ask our team about fit, colour or neckline changes, adding or removing pieces, or arranging a video consultation. If you need the outfit for a particular date, share it when you get in touch. Options and timing depend on the piece.",
+    "shipping_text": "See our Shipping and Delivery page for store information. If you need your outfit by a specific date, contact us before ordering."
+  },
+  "header": {
+    "welcome_text": {
+      "value": "Free shipping on orders over $100",
+      "type": "text"
+    },
+    "phone_text": {
+      "value": "Style Hotline: +1 555 FASHION",
+      "type": "text"
+    },
+    "show_welcome": {
+      "value": true,
+      "type": "boolean"
+    },
+    "show_phone": {
+      "value": true,
+      "type": "boolean"
+    }
+  },
+  "hero": {
+    "badge_text": {
+      "value": "Spring Collection 2024",
+      "type": "text"
+    },
+    "title": {
+      "value": "Define Your Style",
+      "type": "text"
+    },
+    "subtitle": {
+      "value": "Discover the latest trends and timeless pieces that express your unique personality and elevate your wardrobe.",
+      "type": "textarea"
+    },
+    "button_text": {
+      "value": "Shop Now",
+      "type": "text"
+    },
+    "button_link": {
+      "value": "#",
+      "type": "text"
+    },
+    "secondary_button_text": {
+      "value": "View Lookbook",
+      "type": "text"
+    },
+    "secondary_button_link": {
+      "value": "#",
+      "type": "text"
+    },
+    "image": {
+      "value": "/storage/media/36/home-banner-fashion.png",
+      "type": "image"
+    },
+    "info_boxes": [
+      {
+        "icon": "truck",
+        "title": "Express Delivery",
+        "description": "Next-day delivery available"
+      },
+      {
+        "icon": "refresh-cw",
+        "title": "Easy Exchanges",
+        "description": "60-day exchange policy"
+      },
+      {
+        "icon": "award",
+        "title": "Premium Quality",
+        "description": "Curated designer pieces"
+      }
+    ]
+  },
+  "categories": {
+    "title": {
+      "value": "Shop by Style",
+      "type": "text"
+    },
+    "description": {
+      "value": "Explore our curated collections designed for every occasion and personal style preference.",
+      "type": "textarea"
+    },
+    "view_all_text": {
+      "value": "View All Categories",
+      "type": "text"
+    }
+  },
+  "featured_products": {
+    "title": {
+      "value": "Editor's Picks",
+      "type": "text"
+    },
+    "description": {
+      "value": "Handpicked by our style experts - the must-have pieces that define this season's trends.",
+      "type": "textarea"
+    },
+    "view_all_text": {
+      "value": "View All Products",
+      "type": "text"
+    }
+  },
+  "cta_section": {
+    "cta_boxes": [
+      {
+        "icon": "sparkles",
+        "title": "Personal Styling",
+        "subtitle": "Free styling consultation"
+      },
+      {
+        "icon": "heart",
+        "title": "Wishlist Alerts",
+        "subtitle": "Get notified when items go on sale"
+      },
+      {
+        "icon": "gift",
+        "title": "Gift Cards",
+        "subtitle": "Perfect for fashion lovers"
+      },
+      {
+        "icon": "users",
+        "title": "VIP Membership",
+        "subtitle": "Exclusive access & rewards"
+      }
+    ]
+  },
+  "trending_products": {
+    "title": {
+      "value": "Trending Now",
+      "type": "text"
+    },
+    "description": {
+      "value": "The hottest pieces everyone's talking about - from runway to street style.",
+      "type": "textarea"
+    },
+    "view_all_text": {
+      "value": "View All Products",
+      "type": "text"
+    }
+  },
+  "brand_logos": {
+    "title": {
+      "value": "Featured Brands",
+      "type": "text"
+    },
+    "logos": [
+      {
+        "image": "/storage/media/37/brand-logo-fashion-1.png"
+      },
+      {
+        "image": "/storage/media/38/brand-logo-fashion-2.png"
+      },
+      {
+        "image": "/storage/media/39/brand-logo-fashion-3.png"
+      },
+      {
+        "image": "/storage/media/40/brand-logo-fashion-4.png"
+      }
+    ]
+  },
+  "newsletter": {
+    "title": {
+      "value": "Style Insider",
+      "type": "text"
+    },
+    "subtitle": {
+      "value": "Be the first to know about new arrivals, exclusive sales, and styling tips from our fashion experts.",
+      "type": "textarea"
+    },
+    "placeholder_text": {
+      "value": "Enter your email for style updates",
+      "type": "text"
+    },
+    "button_text": {
+      "value": "Join Now",
+      "type": "text"
+    },
+    "success_title": {
+      "value": "Thank You!",
+      "type": "text"
+    },
+    "success_text": {
+      "value": "You've been successfully subscribed to our newsletter.",
+      "type": "text"
+    },
+    "privacy_text": {
+      "value": "Unsubscribe anytime. Your style, your choice.",
+      "type": "text"
+    }
+  },
+  "blog": {
+    "title": {
+      "value": "Style Journal",
+      "type": "text"
+    },
+    "description": {
+      "value": "Fashion insights, styling tips, and trend forecasts from industry experts and influencers.",
+      "type": "textarea"
+    },
+    "view_all_text": {
+      "value": "View All Articles",
+      "type": "text"
+    },
+    "read_more_text": {
+      "value": "Read More",
+      "type": "text"
+    }
+  },
+  "footer": {
+    "description": {
+      "value": "Your destination for contemporary fashion and timeless style. Curating the world's best designers and emerging brands.",
+      "type": "textarea"
+    },
+    "menu1": {
+      "title": {
+        "value": "Customer Care",
+        "type": "text"
+      },
+      "links": [
+        {
+          "name": "Size Guide",
+          "href": "#"
+        },
+        {
+          "name": "Shipping & Returns",
+          "href": "#"
+        },
+        {
+          "name": "Contact Us",
+          "href": "#"
+        },
+        {
+          "name": "Style Advice",
+          "href": "#"
+        }
+      ]
+    },
+    "menu2": {
+      "title": {
+        "value": "Company",
+        "type": "text"
+      },
+      "links": [
+        {
+          "name": "About Us",
+          "href": "#"
+        },
+        {
+          "name": "Careers",
+          "href": "#"
+        },
+        {
+          "name": "Press",
+          "href": "#"
+        },
+        {
+          "name": "Privacy Policy",
+          "href": "#"
+        }
+      ]
+    },
+    "contact_title": {
+      "value": "Contact Us",
+      "type": "text"
+    },
+    "contact": {
+      "address": {
+        "value": "789 Fashion Avenue, Style District, NY 10018",
+        "type": "textarea"
+      },
+      "phone": {
+        "value": "+1 (555) 328-4466",
+        "type": "text"
+      },
+      "email": {
+        "value": "hello@fashionstore.com",
+        "type": "email"
+      }
+    },
+    "social_links": [
+      {
+        "platform": "instagram",
+        "url": ""
+      },
+      {
+        "platform": "tiktok",
+        "url": ""
+      },
+      {
+        "platform": "pinterest",
+        "url": ""
+      },
+      {
+        "platform": "youtube",
+        "url": ""
+      }
+    ],
+    "copyright_text": {
+      "value": "© {year} {store_name}. All rights reserved.",
+      "type": "text"
+    }
+  },
+  "homepage_section_order": [
+    "hero_slides",
+    "festive_silhouettes",
+    "new_arrivals",
+    "collectors_sale",
+    "stylist_campaign",
+    "shop_by_style",
+    "jashn_e_firozah",
+    "sitaara",
+    "celebrity_closet",
+    "wedding_atelier",
+    "velvet_collection",
+    "mehfil",
+    "shop_the_look",
+    "customer_stories",
+    "riwaayat",
+    "bridal_stories",
+    "wedding_rituals",
+    "store_locations",
+    "our_offering",
+    "service_banner",
+    "featured_in",
+    "footer_discovery"
+  ],
+  "hero_slides": {
+    "visible": true,
+    "slides": [
+      {
+        "desktop_image": "/images/heritage/hero-1.png",
+        "mobile_image": "/images/heritage/hero-1-mobile.png",
+        "alt_text": "",
+        "heading": "",
+        "subtitle": "",
+        "destination_link": "https://sheetalbatra.com/collections/shop-festive-must-haves"
+      },
+      {
+        "desktop_image": "/images/heritage/hero-2.png",
+        "mobile_image": "/images/heritage/hero-2-mobile.png",
+        "alt_text": "",
+        "heading": "",
+        "subtitle": "",
+        "destination_link": "https://sheetalbatra.com/collections/luxury-rush"
+      },
+      {
+        "desktop_image": "/images/heritage/hero-3.png",
+        "mobile_image": "/images/heritage/hero-3-mobile.png",
+        "alt_text": "",
+        "heading": "",
+        "subtitle": "",
+        "destination_link": "https://sheetalbatra.com/collections/roohani"
+      },
+      {
+        "desktop_image": "/images/heritage/hero-4.png",
+        "mobile_image": "/images/heritage/hero-4-mobile.png",
+        "alt_text": "",
+        "heading": "",
+        "subtitle": "",
+        "destination_link": "https://sheetalbatra.com/collections/mehrang"
+      },
+      {
+        "desktop_image": "/images/heritage/hero-5.png",
+        "mobile_image": "/images/heritage/hero-5-mobile.png",
+        "alt_text": "",
+        "heading": "",
+        "subtitle": "",
+        "destination_link": "https://sheetalbatra.com/pages/rakul-preet"
+      }
+    ]
+  },
+  "festive_silhouettes": {
+    "visible": true,
+    "heading": "Festive season's most coveted silhouettes",
+    "destination_link": "https://sheetalbatra.com/collections/best-sellers-1",
+    "link_text": "View all products"
+  },
+  "new_arrivals": {
+    "visible": true,
+    "heading": "NEW ARRIVALS",
+    "destination_link": "https://sheetalbatra.com/collections/new-arrivals",
+    "link_text": "View all products"
+  },
+  "shop_by_style": {
+    "visible": true,
+    "heading": "Shop By Style"
+  },
+  "jashn_e_firozah": {
+    "visible": true,
+    "heading": "JASHN-E-FIROZAH",
+    "text": "Timeless Classics",
+    "destination_link": "https://sheetalbatra.com/collections/jashn-e-firozah-all",
+    "link_text": "View all products"
+  },
+  "sitaara": {
+    "visible": true,
+    "heading": "SITAARA",
+    "destination_link": "https://sheetalbatra.com/collections/sitaara",
+    "link_text": "View all products"
+  },
+  "celebrity_closet": {
+    "visible": true,
+    "heading": "CELEBRITY CLOSET",
+    "text": "Loved By",
+    "destination_link": "https://sheetalbatra.com/collections/celebrity-influencer",
+    "link_text": "View all products"
+  },
+  "wedding_atelier": {
+    "visible": true,
+    "destination_link": "https://sheetalbatra.com/pages/wedding",
+    "mobile_image": "/images/heritage/editorial/40.png",
+    "image": "/images/heritage/editorial/41.png",
+    "image_alt_text": "The Wedding Atelier"
+  },
+  "stylist_campaign": {
+    "visible": true,
+    "heading": "Your perfect outfit is waiting",
+    "text": "Tell us what you love, and our stylist will find it for you!",
+    "link_text": "Chat with our stylist",
+    "background_color": "#d0ba68",
+    "whatsapp_logo": "/images/bobby-whatsapp-white.svg"
+  },
+  "velvet_collection": {
+    "visible": true,
+    "heading": "VELVET SUIT & KURTA SETS",
+    "destination_link": "https://sheetalbatra.com/collections/velvet-suit-for-women",
+    "link_text": "View all products"
+  },
+  "mehfil": {
+    "visible": true,
+    "heading": "MEHFIL",
+    "destination_link": "https://sheetalbatra.com/collections/mehfil",
+    "link_text": "View all products"
+  },
+  "shop_the_look": {
+    "visible": true,
+    "heading": "Shop the Look",
+    "image": "/images/heritage/editorial/64.png",
+    "image_alt_text": "Rakul preet singh in nagma - orange lehenga set with blouse & rani hot pink dupatta",
+    "link_text": "View product",
+    "image_2": "/images/heritage/editorial/65.jpg",
+    "image_alt_text_2": "Liana hotpink chauga with salwar",
+    "link_text_2": "View product",
+    "image_3": "/images/heritage/editorial/67.jpg",
+    "image_alt_text_3": "Ena - daisy ivory with pink long a-line kurta with palazzo and dupatta",
+    "link_text_3": "View product",
+    "image_4": "/images/heritage/editorial/69.jpg",
+    "image_alt_text_4": "Shehnaaz gill in yusra - daisy ivory long kurta with palazzo and dupatta",
+    "link_text_4": "View product",
+    "image_5": "/images/heritage/editorial/71.jpg",
+    "image_alt_text_5": "Anaisha - carnation pink short kurta with farshi salwar",
+    "link_text_5": "View product",
+    "image_6": "/images/heritage/editorial/64.png",
+    "image_alt_text_6": "Rakul Preet Singh In Nagma - Orange Lehenga Set With Blouse & Rani Hot Pink Dupatta",
+    "link_text_6": "View product",
+    "image_7": "/images/heritage/editorial/65.jpg",
+    "image_alt_text_7": "",
+    "link_text_7": "View product",
+    "image_8": "/images/heritage/editorial/67.jpg",
+    "image_alt_text_8": "",
+    "link_text_8": "View product",
+    "image_9": "/images/heritage/editorial/69.jpg",
+    "image_alt_text_9": "",
+    "link_text_9": "View product",
+    "image_10": "/images/heritage/editorial/71.jpg",
+    "image_alt_text_10": "",
+    "link_text_10": "View product"
+  },
+  "customer_stories": {
+    "visible": true,
+    "heading": "Love from #SBFamily",
+    "destination_link": "https://sheetalbatra.com/products/mehrish-hotpink-short-kalidaar-choga-with-salwar",
+    "image": "/images/heritage/editorial/73.jpg",
+    "image_alt_text": "REEMA DHUKA Hi! Just wanted to thank you for the beautiful outfits and all the help! Received so many compliments. Thank you once again! 🩷 Shop this Look →",
+    "text": "REEMA DHUKA Hi! Just wanted to thank you for the beautiful outfits and all the help! Received so many compliments. Thank you once again! 🩷",
+    "text_2": "Hi! Just wanted to thank you for the beautiful outfits and all the help! Received so many compliments. Thank you once again! 🩷",
+    "text_3": "Shop this look →",
+    "destination_link_2": "https://sheetalbatra.com/products/sabirah-deep-blue",
+    "image_2": "/images/heritage/editorial/74.png",
+    "image_alt_text_2": "KARAN DHILLON I absolutely loved my outfit! ❤️ It made me feel beautiful, confident, and so special. The fit and details were perfect, and I received so many compliments. Thank you for making me feel amazing! ✨💕 Shop this Look →",
+    "text_4": "KARAN DHILLON I absolutely loved my outfit! ❤️ It made me feel beautiful, confident, and so special. The fit and details were perfect, and I received so many compliments. Thank you for making me feel amazing! ✨💕",
+    "text_5": "I absolutely loved my outfit! ❤️ It made me feel beautiful, confident, and so special. The fit and details were perfect, and I received so many compliments. Thank you for making me feel amazing! ✨💕",
+    "text_6": "Shop this look →",
+    "destination_link_3": "https://sheetalbatra.com/products/mehak-deep-red-short-kurta-with-salwar-and-dupatta",
+    "image_3": "/images/heritage/editorial/75.jpg",
+    "image_alt_text_3": "SHEETAL GOYAL Absolutely loved my beautiful suit from Sheetal Batra! ❤️ The outfit is so elegant, and the intricate detailing makes it even more special. Thank you for such a lovely ensemble! ✨ Shop this Look →",
+    "text_7": "SHEETAL GOYAL Absolutely loved my beautiful suit from Sheetal Batra! ❤️ The outfit is so elegant, and the intricate detailing makes it even more special. Thank you for such a lovely ensemble! ✨",
+    "text_8": "Absolutely loved my beautiful suit from Sheetal Batra! ❤️ The outfit is so elegant, and the intricate detailing makes it even more special. Thank you for such a lovely ensemble! ✨",
+    "text_9": "Shop this look →",
+    "destination_link_4": "https://sheetalbatra.com/products/mazneen-hotpink-sharara",
+    "image_4": "/images/heritage/editorial/76.jpg",
+    "image_alt_text_4": "RACHNA PURI Absolutely in love with my gorgeous outfit from Sheetal Batra! ❤️ The colours, intricate embroidery and beautiful detailing are simply stunning. Thank you for making my special occasion even more memorable! ✨ Shop this Look →",
+    "text_10": "RACHNA PURI Absolutely in love with my gorgeous outfit from Sheetal Batra! ❤️ The colours, intricate embroidery and beautiful detailing are simply stunning. Thank you for making my special occasion even more memorable! ✨",
+    "text_11": "Absolutely in love with my gorgeous outfit from Sheetal Batra! ❤️ The colours, intricate embroidery and beautiful detailing are simply stunning. Thank you for making my special occasion even more memorable! ✨",
+    "text_12": "Shop this look →",
+    "destination_link_5": "https://sheetalbatra.com/products/rabhya-deep-purple-tilla-embroidered-kurta-set",
+    "image_5": "/images/heritage/editorial/77.jpg",
+    "image_alt_text_5": "KAMYA ARORA Thank you for the beautiful and super gorgeous suit ❤️❤️ Exactly the way I imagined. Big thank you to the team and their efforts to make my day even more special by delivering it on time Shop this Look →",
+    "text_13": "KAMYA ARORA Thank you for the beautiful and super gorgeous suit ❤️❤️ Exactly the way I imagined. Big thank you to the team and their efforts to make my day even more special by delivering it on time",
+    "text_14": "Thank you for the beautiful and super gorgeous suit ❤️❤️ Exactly the way I imagined. Big thank you to the team and their efforts to make my day even more special by delivering it on time",
+    "text_15": "Shop this look →",
+    "destination_link_6": "https://sheetalbatraindia.myshopify.com/products/sidra-sbh019",
+    "image_6": "/images/heritage/editorial/78.png",
+    "image_alt_text_6": "SHAILI BUTTAR I just got my wedding sneak peek, and my heart is so full! Thank you for creating such gorgeous outfits for me and my mom. You made us feel absolutely beautiful. Shop this Look →",
+    "text_16": "SHAILI BUTTAR I just got my wedding sneak peek, and my heart is so full! Thank you for creating such gorgeous outfits for me and my mom. You made us feel absolutely beautiful.",
+    "text_17": "I just got my wedding sneak peek, and my heart is so full! Thank you for creating such gorgeous outfits for me and my mom. You made us feel absolutely beautiful.",
+    "text_18": "Shop this look →",
+    "destination_link_7": "https://sheetalbatra.com/products/mohsina-hotpink-kalidaar-choga-set",
+    "image_7": "/images/heritage/editorial/79.jpg",
+    "image_alt_text_7": "SAHER IMAM All my love and best wishes! The quality of the outfit, finish and craftsmanship are exceptional. Above all, the shopping experience within 48 hours was incredible. Shop this Look →",
+    "text_19": "SAHER IMAM All my love and best wishes! The quality of the outfit, finish and craftsmanship are exceptional. Above all, the shopping experience within 48 hours was incredible.",
+    "text_20": "All my love and best wishes! The quality of the outfit, finish and craftsmanship are exceptional. Above all, the shopping experience within 48 hours was incredible.",
+    "text_21": "Shop this look →",
+    "destination_link_8": "https://sheetalbatra.com/products/mohsina-hotpink-kalidaar-choga-set",
+    "image_8": "/images/heritage/editorial/80.jpg",
+    "image_alt_text_8": "DIVYA DUGGAL Thank you for this gorgeous outfit. You made me look like a dream. I received countless compliments throughout the event. Shop this Look →",
+    "text_22": "DIVYA DUGGAL Thank you for this gorgeous outfit. You made me look like a dream. I received countless compliments throughout the event.",
+    "text_23": "Thank you for this gorgeous outfit. You made me look like a dream. I received countless compliments throughout the event.",
+    "text_24": "Shop this look →",
+    "destination_link_9": "https://sheetalbatra.com/products/warizah-rosepink-short-anarkali-with-salwar-and-dupatta-lxrts",
+    "image_9": "/images/heritage/editorial/81.jpg",
+    "image_alt_text_9": "RIDHI LIKHI Grace in every thread - friends adorned in Sheetal Batra couture. Shop this Look →",
+    "text_25": "RIDHI LIKHI Grace in every thread - friends adorned in Sheetal Batra couture.",
+    "text_26": "Grace in every thread - friends adorned in Sheetal Batra couture.",
+    "text_27": "Shop this look →",
+    "destination_link_10": "https://sheetalbatra.com/collections/kaarigari/products/intezaar",
+    "image_10": "/images/heritage/editorial/82.jpg",
+    "image_alt_text_10": "EKTA This ivory outfit by Sheetal Batra has such a regal charm to it! I absolutely loved wearing it—it’s so classy and elegant, with the perfect touch of sophistication. Shop this Look →",
+    "text_28": "EKTA This ivory outfit by Sheetal Batra has such a regal charm to it! I absolutely loved wearing it—it’s so classy and elegant, with the perfect touch of sophistication.",
+    "text_29": "This ivory outfit by Sheetal Batra has such a regal charm to it! I absolutely loved wearing it—it’s so classy and elegant, with the perfect touch of sophistication.",
+    "text_30": "Shop this look →",
+    "destination_link_11": "https://sheetalbatra.com/pages/searchtap-search?q=mohsina",
+    "image_11": "/images/heritage/editorial/83.jpg",
+    "image_alt_text_11": "INSHIKA CHHABRA Me and my sister loved twinning in sheetal batra ❤ Shop this Look →",
+    "text_31": "INSHIKA CHHABRA Me and my sister loved twinning in sheetal batra ❤",
+    "text_32": "Me and my sister loved twinning in sheetal batra ❤",
+    "text_33": "Shop this look →",
+    "destination_link_12": "https://sheetalbatra.com/products/mehrish-hotpink-short-kalidaar-choga-with-salwar",
+    "image_12": "/images/heritage/editorial/84.jpg",
+    "image_alt_text_12": "KIRAN SHERGILL I can’t fully express how much I loved wearing this label. The number of compliments and heads turning because of this outfit was amazing! Thank you for adding it to my trousseau. I can’t wait to purchase more outfits soon! 🩷 Shop this Look →",
+    "text_34": "KIRAN SHERGILL I can’t fully express how much I loved wearing this label. The number of compliments and heads turning because of this outfit was amazing! Thank you for adding it to my trousseau. I can’t wait to purchase more outfits soon! 🩷",
+    "text_35": "I can’t fully express how much I loved wearing this label. The number of compliments and heads turning because of this outfit was amazing! Thank you for adding it to my trousseau. I can’t wait to purchase more outfits soon! 🩷",
+    "text_36": "Shop this look →",
+    "destination_link_13": "https://sheetalbatra.com/products/sanvi-blush-pink-long-choga-with-salwar",
+    "image_13": "/images/heritage/editorial/85.jpg",
+    "image_alt_text_13": "TRIPATI SHARMA During festival season I wait to flaunt my outfits from Sheetal’s collections ever since I’ve been introduced to the brand. Everything is so perfect about the outfits. Shop this Look →",
+    "text_37": "TRIPATI SHARMA During festival season I wait to flaunt my outfits from Sheetal’s collections ever since I’ve been introduced to the brand. Everything is so perfect about the outfits.",
+    "text_38": "During festival season I wait to flaunt my outfits from Sheetal’s collections ever since I’ve been introduced to the brand. Everything is so perfect about the outfits.",
+    "text_39": "Shop this look →",
+    "destination_link_14": "https://sheetalbatra.com/products/mehrish-hotpink-short-kalidaar-choga-with-salwar",
+    "image_14": "/images/heritage/editorial/86.png",
+    "image_alt_text_14": "DEEPTI CHHABRA Loved wearing this stunning Sheetal Batra outfit. The way it fit, the attention to detail and the overall design are simply perfect. Thank you for making my even more memorable! Shop this Look →",
+    "text_40": "DEEPTI CHHABRA Loved wearing this stunning Sheetal Batra outfit. The way it fit, the attention to detail and the overall design are simply perfect. Thank you for making my even more memorable!",
+    "text_41": "Loved wearing this stunning Sheetal Batra outfit. The way it fit, the attention to detail and the overall design are simply perfect. Thank you for making my even more memorable!",
+    "text_42": "Shop this look →"
+  },
+  "riwaayat": {
+    "visible": true,
+    "heading": "RIWAAYAT",
+    "destination_link": "https://sheetalbatra.com/collections/riwaayat",
+    "link_text": "View all products"
+  },
+  "bridal_stories": {
+    "visible": true,
+    "destination_link": "https://sheetalbatra.com/products/amirah-hot-pink",
+    "image": "/images/heritage/editorial/97.jpg",
+    "image_alt_text": "VIDHUSHRI SINGHAL",
+    "text": "VIDHUSHRI SINGHAL",
+    "destination_link_2": "https://sheetalbatra.com/products/mahanoor-dabka-zardozi-embroidered-pure-silk-red-bridal-lehenga-set",
+    "image_2": "/images/heritage/editorial/98.jpg",
+    "image_alt_text_2": "RHEA MEHRA",
+    "text_2": "RHEA MEHRA",
+    "destination_link_3": "https://sheetalbatra.com/products/aashina-dabka-zardozi-embroidered-pure-tissue-mustard-lehenga-set0",
+    "image_3": "/images/heritage/editorial/99.jpg",
+    "image_alt_text_3": "SAKSHI SABOO",
+    "text_3": "SAKSHI SABOO",
+    "destination_link_4": "https://sheetalbatra.com/products/mazneen-hotpink-sharara",
+    "image_4": "/images/heritage/editorial/100.png",
+    "image_alt_text_4": "SAYLI SHRIVASTAV",
+    "text_4": "SAYLI SHRIVASTAV",
+    "destination_link_5": "https://sheetalbatra.com/products/mazneen-hotpink-sharara",
+    "image_5": "/images/heritage/editorial/101.jpg",
+    "image_alt_text_5": "SONALI KAPOOR",
+    "text_5": "SONALI KAPOOR",
+    "destination_link_6": "https://sheetalbatra.com/products/mishika-deep-red-kurta-with-sharara-and-dupatta",
+    "image_6": "/images/heritage/editorial/102.jpg",
+    "image_alt_text_6": "GURLEEN KAUR",
+    "text_6": "GURLEEN KAUR",
+    "destination_link_7": "https://sheetalbatra.com/products/shazfa-sbh018",
+    "image_7": "/images/heritage/editorial/103.jpg",
+    "image_alt_text_7": "ANUSHREE MISHRA",
+    "text_7": "ANUSHREE MISHRA",
+    "image_8": "/images/heritage/editorial/avani.jpg",
+    "image_alt_text_8": "",
+    "text_8": "Avani Joshi",
+    "destination_link_8": "https://sheetalbatra.com/pages/sb-family",
+    "link_text": "Show more"
+  },
+  "wedding_rituals": {
+    "visible": true,
+    "heading": "A Look for Every Ritual",
+    "destination_link": "https://sheetalbatra.com/collections/poojas",
+    "image": "/images/heritage/editorial/104.png",
+    "image_alt_text": "",
+    "text": "POOJA",
+    "text_2": "View products",
+    "destination_link_2": "https://sheetalbatra.com/collections/haldi",
+    "image_2": "/images/heritage/editorial/105.png",
+    "image_alt_text_2": "",
+    "text_3": "HALDI",
+    "text_4": "View products",
+    "destination_link_3": "https://sheetalbatra.com/collections/mehendi",
+    "image_3": "/images/heritage/editorial/106.png",
+    "image_alt_text_3": "",
+    "text_5": "MEHENDI",
+    "text_6": "View products",
+    "destination_link_4": "https://sheetalbatra.com/collections/wedding",
+    "image_4": "/images/heritage/editorial/107.png",
+    "image_alt_text_4": "",
+    "text_7": "SHAADI",
+    "text_8": "View products",
+    "destination_link_5": "https://sheetalbatra.com/collections/mother-of-the-bride",
+    "image_5": "/images/heritage/editorial/108.png",
+    "image_alt_text_5": "",
+    "text_9": "MOTHER OF THE BRIDE",
+    "text_10": "View products",
+    "destination_link_6": "https://sheetalbatra.com/collections/bridesmaid",
+    "image_6": "/images/heritage/editorial/109.png",
+    "image_alt_text_6": "",
+    "text_11": "BRIDESMAID",
+    "text_12": "View products",
+    "destination_link_7": "https://sheetalbatra.com/collections/a-look-for-every-ritual",
+    "link_text": "Show more"
+  },
+  "store_locations": {
+    "visible": true,
+    "heading": "Discover a shopping experience like never before",
+    "image": "/images/heritage/editorial/1.png",
+    "image_alt_text": "Sheetal Batra store",
+    "image_2": "/images/heritage/editorial/2.png",
+    "image_alt_text_2": "Sheetal Batra store",
+    "text": "S-208, Greater Kailash II, Basement, New Delhi",
+    "text_2": "Delhi 110048",
+    "text_3": "Open 7 Days 10am – 8pm",
+    "text_4": "+917065112311",
+    "destination_link": "https://maps.app.goo.gl/bva4qHyJvV11pqRA7",
+    "link_text": "Get directions",
+    "text_5": "S.C.O no. 22, Sun View Plaza",
+    "text_6": "Ludhiana, Punjab 142027",
+    "text_7": "Open 7 Days 10am – 8pm",
+    "text_8": "+917973237829",
+    "destination_link_2": "https://maps.app.goo.gl/TrBj2TAE39T82Rqj6",
+    "link_text_2": "Get directions"
+  },
+  "our_offering": {
+    "visible": true,
+    "heading": "Our Offering",
+    "destination_link": "https://sheetalbatra.com/pages/heritage-trust-certification",
+    "image": "/images/heritage/editorial/3.png",
+    "image_alt_text": "Unlimited repair, renewal & revival policy",
+    "heading_2": "Unlimited repair, renewal & revival policy",
+    "text": "Care for your garments with the Heritage & Trust service.",
+    "destination_link_2": "https://sheetalbatra.com/pages/appointments-get-in-touch",
+    "image_2": "/images/heritage/editorial/4.jpg",
+    "image_alt_text_2": "Video consultations",
+    "heading_3": "Video consultations",
+    "text_2": "Meet an in-house stylist by video call.",
+    "destination_link_3": "https://sheetalbatra.com/collections/all",
+    "image_3": "/images/heritage/editorial/5.jpg",
+    "image_alt_text_3": "Custom fittings",
+    "heading_4": "Custom fittings",
+    "text_3": "Arrange tailoring to suit your measurements."
+  },
+  "service_banner": {
+    "visible": true,
+    "image": "/images/heritage/editorial/110.png",
+    "image_alt_text": ""
+  },
+  "featured_in": {
+    "visible": true,
+    "heading": "Featured In",
+    "destination_link": "https://sheetalbatra.com/pages/in-the-press",
+    "image": "/images/heritage/editorial/6.png",
+    "image_alt_text": "",
+    "destination_link_2": "https://sheetalbatra.com/pages/in-the-press",
+    "image_2": "/images/heritage/editorial/7.png",
+    "image_alt_text_2": "",
+    "destination_link_3": "https://sheetalbatra.com/pages/in-the-press",
+    "image_3": "/images/heritage/editorial/8.png",
+    "image_alt_text_3": "",
+    "destination_link_4": "https://sheetalbatra.com/pages/in-the-press",
+    "image_4": "/images/heritage/editorial/9.png",
+    "image_alt_text_4": "",
+    "destination_link_5": "https://sheetalbatra.com/pages/in-the-press",
+    "image_5": "/images/heritage/editorial/10.png",
+    "image_alt_text_5": ""
+  },
+  "footer_discovery": {
+    "visible": true,
+    "heading": "SHOP BY COLOR",
+    "destination_link": "https://sheetalbatra.com/collections/red-lehenga",
+    "link_text": "Red Lehengas",
+    "destination_link_2": "https://sheetalbatra.com/collections/orange-lehenga",
+    "link_text_2": "Orange Lehengas",
+    "destination_link_3": "https://sheetalbatra.com/collections/white-lehenga",
+    "link_text_3": "White Lehengas",
+    "destination_link_4": "https://sheetalbatra.com/collections/pink-lehenga",
+    "link_text_4": "Pink Lehengas",
+    "destination_link_5": "https://sheetalbatra.com/collections/red-suit-for-women",
+    "link_text_5": "Red Suit & Kurta Sets",
+    "destination_link_6": "https://sheetalbatra.com/collections/white-kurta-sets-for-women",
+    "link_text_6": "White Suit & Kurta Sets",
+    "destination_link_7": "https://sheetalbatra.com/collections/pink-kurta-sets-for-women",
+    "link_text_7": "Pink Suit & Kurta Sets",
+    "destination_link_8": "https://sheetalbatra.com/collections/blue-kurta-sets-for-women",
+    "link_text_8": "Blue Suit & Kurta Sets",
+    "destination_link_9": "https://sheetalbatra.com/collections/yellow-kurta-sets-for-women",
+    "link_text_9": "Yellow Suit & Kurta Sets",
+    "destination_link_10": "https://sheetalbatra.com/collections/maroon-kurta-sets-for-women",
+    "link_text_10": "Maroon Suit & Kurta Sets",
+    "destination_link_11": "https://sheetalbatra.com/collections/green-suit-for-women",
+    "link_text_11": "Green Suit & Kurta Sets",
+    "destination_link_12": "https://sheetalbatra.com/collections/orange-kurta-sets-for-women",
+    "link_text_12": "Orange Suit & Kurta Sets",
+    "destination_link_13": "https://sheetalbatra.com/collections/pastels",
+    "link_text_13": "Pastels",
+    "destination_link_14": "https://sheetalbatra.com/collections/pastel-lehenga",
+    "link_text_14": "Pastel Lehengas",
+    "destination_link_15": "https://sheetalbatra.com/collections/ivory-lehenga",
+    "link_text_15": "Ivory Lehengas",
+    "heading_2": "SHOP BY FABRIC",
+    "destination_link_16": "https://sheetalbatra.com/collections/silk-kurta-sets-for-women",
+    "link_text_16": "Silk Suit & Kurta Sets",
+    "destination_link_17": "https://sheetalbatra.com/collections/velvet-suit-for-women",
+    "link_text_17": "Velvet Suit & Kurta Sets",
+    "destination_link_18": "https://sheetalbatra.com/collections/chanderi-silk-suit-for-women",
+    "link_text_18": "Chanderi Suit & Kurta Sets",
+    "destination_link_19": "https://sheetalbatra.com/collections/embroidered-kurta-for-women",
+    "link_text_19": "Embroidered Suit & Kurta Sets",
+    "heading_3": "SHOP BY STYLE",
+    "destination_link_20": "https://sheetalbatra.com/collections/party-wear-suit-for-women",
+    "link_text_20": "Party Wear Suit Sets",
+    "destination_link_21": "https://sheetalbatra.com/collections/punjabi-suits-for-women",
+    "link_text_21": "Punjabi Suits",
+    "destination_link_22": "https://sheetalbatra.com/collections/dogri-suits-for-women",
+    "link_text_22": "Dogri Suits",
+    "destination_link_23": "https://sheetalbatra.com/collections/heavy-suits-with-dupatta-for-women",
+    "link_text_23": "Heavy Suits & Dupatta",
+    "destination_link_24": "https://sheetalbatra.com/collections/straight-kurta-for-women",
+    "link_text_24": "Straight Kurta Sets",
+    "destination_link_25": "https://sheetalbatra.com/collections/short-kurti-with-sharara",
+    "link_text_25": "Short Kurti with Sharara",
+    "destination_link_26": "https://sheetalbatra.com/collections/designer-dhoti-style-dresses-online",
+    "link_text_26": "Dhoti Kurta",
+    "destination_link_27": "https://sheetalbatra.com/collections/in-store-choga-s-kurta-s",
+    "link_text_27": "Kalidar Choga & Kurta",
+    "destination_link_28": "https://sheetalbatra.com/collections/bridal-suits",
+    "link_text_28": "Bridal Suits",
+    "destination_link_29": "https://sheetalbatra.com/collections/wedding-suits-for-women",
+    "link_text_29": "Wedding Suits",
+    "destination_link_30": "https://sheetalbatra.com/collections/sharara-suit-for-wedding",
+    "link_text_30": "Sharara Suits",
+    "destination_link_31": "https://sheetalbatra.com/collections/designer-mehendi-lehenga",
+    "link_text_31": "Designer Mehendi Lehenga",
+    "destination_link_32": "https://sheetalbatra.com/collections/designer-haldi-lehenga",
+    "link_text_32": "Designer Haldi Lehenga",
+    "destination_link_33": "https://sheetalbatra.com/collections/designer-engagement-lehenga",
+    "link_text_33": "Designer Engagement Lehenga",
+    "destination_link_34": "https://sheetalbatra.com/collections/designer-sangeet-lehenga",
+    "link_text_34": "Designer Sangeet Lehenga",
+    "destination_link_35": "https://sheetalbatra.com/collections/designer-reception-lehenga",
+    "link_text_35": "Designer Reception Lehenga",
+    "destination_link_36": "https://sheetalbatra.com/collections/designer-gota-patti-lehenga",
+    "link_text_36": "Gota Patti Lehenga",
+    "destination_link_37": "https://sheetalbatra.com/collections/designer-zardosi-lehenga",
+    "link_text_37": "Zardosi Lehenga"
+  },
+  "announcement": {
+    "visible": true,
+    "text": "Effortless Elegance, Delivered",
+    "alternate_message": "Secure Delivery To Your Doorstep"
+  },
+  "heritage_footer": {
+    "phone": "",
+    "email": "",
+    "address": "",
+    "whatsapp_label": "Chat on WhatsApp",
+    "visible": true,
+    "heading": "ABOUT US",
+    "text": "A women-led brand spanning decades, rooted in tradition and driven by the hope of reviving the timeless opulence of a bygone era.",
+    "text_2": "Contact Us:",
+    "text_3": "S-208, Greater Kailash II, Basement, New Delhi, Delhi 110048",
+    "text_4": "Flagship Store: +917065112311",
+    "text_5": "Customer Service: +919773983391",
+    "text_6": "Landline Number: 01143026986",
+    "text_7": "S.C.O no. 22, Sun View Plaza Ludhiana, Punjab 142027",
+    "text_8": "Flagship Store: +917973237829",
+    "text_9": "Customer Service: +919773983391",
+    "destination_link": "mailto:customerservice@sheetalbatra.com",
+    "link_text": "customerservice@sheetalbatra.com",
+    "destination_link_2": "mailto:contactus@sheetalbatra.com",
+    "link_text_2": "contactus@sheetalbatra.com",
+    "destination_link_3": "mailto:marketing@sheetalbatra.com",
+    "link_text_3": "marketing@sheetalbatra.com",
+    "destination_link_4": "mailto:accounts@sheetalbatra.com",
+    "link_text_4": "accounts@sheetalbatra.com",
+    "heading_2": "INFORMATION",
+    "destination_link_5": "https://sheetalbatra.com/pages/about-us",
+    "link_text_5": "About Us",
+    "destination_link_6": "https://sheetalbatra.com/pages/appointments-get-in-touch",
+    "link_text_6": "Appointments/ Get in touch",
+    "destination_link_7": "https://sheetalbatra.com/pages/shipping-and-delivery",
+    "link_text_7": "Shipping And Delivery",
+    "destination_link_8": "https://maps.app.goo.gl/bva4qHyJvV11pqRA7",
+    "link_text_8": "Flagship Store",
+    "destination_link_9": "https://sheetalbatra.com/blogs/blog",
+    "link_text_9": "Blogs",
+    "destination_link_10": "https://sheetalbatra.com/pages/faqs",
+    "link_text_10": "FAQ's",
+    "heading_3": "LEGAL",
+    "destination_link_11": "https://sheetalbatra.com/pages/privacy-policy",
+    "link_text_11": "Privacy Policy",
+    "destination_link_12": "https://sheetalbatra.com/pages/terms-of-service",
+    "link_text_12": "Terms of Service",
+    "destination_link_13": "https://sheetalbatra.com/pages/cancellation-refunds",
+    "link_text_13": "Cancellation & Refunds",
+    "destination_link_14": "https://sheetalbatra.com/pages/returns-refunds-and-exchanges",
+    "link_text_14": "Returns & Exchanges",
+    "heading_4": "NEWSLETTER",
+    "text_10": "Sign up for our newsletter to get early access, exclusive offers, and all the latest scoop from SB Family.",
+    "text_11": "E-mail",
+    "link_text_15": "Subscribe",
+    "destination_link_15": "https://www.facebook.com/batrasheetal",
+    "link_text_16": "Follow on Facebook",
+    "destination_link_16": "https://www.instagram.com/sheetalbatra/?hl=en",
+    "link_text_17": "Follow on Instagram",
+    "destination_link_17": "https://in.pinterest.com/sheetalbatraofficial/",
+    "link_text_18": "Follow on Pinterest",
+    "heading_5": "Sheetal Batra: Designer Indian Ethnic Wear For Women",
+    "text_12": "Discover Indian occasion wear, traditional embroidery and collections for weddings and festivals.",
+    "text_13": "© Sheetal Batra"
+  },
+  "navigation_menu": {
+    "search_placeholder": "Search products",
+    "items": [
+      {
+        "name": "New In",
+        "href": "https://sheetalbatra.com/collections/new-arrivals"
+      },
+      {
+        "name": "Shop",
+        "href": "",
+        "type": "shop"
+      },
+      {
+        "name": "Special Prices",
+        "href": "https://sheetalbatra.com/collections/special-prices"
+      },
+      {
+        "name": "Diwali Edit",
+        "href": "https://sheetalbatra.com/collections/diwali-edit"
+      },
+      {
+        "name": "Festive Favourites",
+        "href": "https://sheetalbatra.com/collections/festive-favourites"
+      },
+      {
+        "name": "Shaadi Season",
+        "href": "https://sheetalbatra.com/pages/shaadi-season"
+      },
+      {
+        "name": "Best Sellers",
+        "href": "https://sheetalbatra.com/collections/best-sellers-1"
+      },
+      {
+        "name": "Celebrity Closet",
+        "href": "https://sheetalbatra.com/collections/celebrity-closet"
+      },
+      {
+        "name": "Last Minute Festive Rush",
+        "href": "https://sheetalbatra.com/collections/luxury-rush"
+      },
+      {
+        "name": "SB Family",
+        "href": "https://sheetalbatra.com/pages/sb-family"
+      },
+      {
+        "name": "Discover",
+        "href": "https://sheetalbatra.com/pages/about-us"
+      }
+    ],
+    "groups": [
+      {
+        "name": "Shop by Style",
+        "links": [
+          {
+            "name": "Shop All",
+            "href": "https://sheetalbatra.com/collections/all/?sort_by=best-selling"
+          },
+          {
+            "name": "Chogas & Kurtas",
+            "href": "https://sheetalbatra.com/collections/designer-embroidered-kurta-sets"
+          },
+          {
+            "name": "Suit Sets",
+            "href": "https://sheetalbatra.com/collections/suit-sets"
+          },
+          {
+            "name": "Shararas & Gararas",
+            "href": "https://sheetalbatra.com/collections/designer-sharara-suits-dresses?sort_by=best-selling"
+          },
+          {
+            "name": "Anarkalis",
+            "href": "https://sheetalbatra.com/collections/anarkalis"
+          },
+          {
+            "name": "Farshi Salwar",
+            "href": "https://sheetalbatra.com/collections/farshi-salwar"
+          },
+          {
+            "name": "Lehengas",
+            "href": "https://sheetalbatra.com/collections/designer-lehenga"
+          },
+          {
+            "name": "Sarees",
+            "href": "https://sheetalbatra.com/collections/sarees"
+          },
+          {
+            "name": "Odhanis/Dupattas",
+            "href": "https://sheetalbatra.com/collections/odhanis-dupattas"
+          }
+        ]
+      },
+      {
+        "name": "Shop By Category",
+        "links": [
+          {
+            "name": "Luxury Pret",
+            "href": "https://sheetalbatra.com/collections/luxury-pret"
+          },
+          {
+            "name": "Festive Wear",
+            "href": "https://sheetalbatra.com/collections/festive-wear"
+          },
+          {
+            "name": "Bridal Wear",
+            "href": "https://sheetalbatra.com/collections/bridal-wear"
+          },
+          {
+            "name": "Velvet Edit",
+            "href": "https://sheetalbatra.com/collections/velvet-suit-for-women"
+          },
+          {
+            "name": "Accessories",
+            "href": "https://sheetalbatra.com/collections/accessories"
+          },
+          {
+            "name": "All Products",
+            "href": "https://sheetalbatra.com/collections/all/?sort_by=best-selling"
+          },
+          {
+            "name": "Kids",
+            "href": "https://sheetalbatra.com/collections/kids"
+          }
+        ]
+      },
+      {
+        "name": "Shop By Collection",
+        "links": [
+          {
+            "name": "Mehrang",
+            "href": "https://sheetalbatra.com/collections/mehrang"
+          },
+          {
+            "name": "Rakul's Brides Today Edit",
+            "href": "https://sheetalbatra.com/pages/rakul-preet"
+          },
+          {
+            "name": "SB Classics",
+            "href": "https://sheetalbatra.com/collections/sb-classics"
+          },
+          {
+            "name": "Roohani",
+            "href": "https://sheetalbatra.com/collections/roohani"
+          },
+          {
+            "name": "Riwaayat",
+            "href": "https://sheetalbatra.com/collections/riwaayat"
+          },
+          {
+            "name": "Savera",
+            "href": "https://sheetalbatra.com/collections/savera"
+          },
+          {
+            "name": "Noor-E-Bahaar",
+            "href": "https://sheetalbatra.com/collections/noor-e-bahaar"
+          },
+          {
+            "name": "Nazakat",
+            "href": "https://sheetalbatra.com/collections/nazaakat"
+          },
+          {
+            "name": "Nazm",
+            "href": "https://sheetalbatra.com/collections/nazm"
+          },
+          {
+            "name": "Gulbandh",
+            "href": "https://sheetalbatra.com/collections/gulbandh"
+          },
+          {
+            "name": "Noorani",
+            "href": "https://sheetalbatra.com/collections/noorani"
+          },
+          {
+            "name": "Bahaar-e-Gul",
+            "href": "https://sheetalbatra.com/collections/bahaar-e-gul"
+          },
+          {
+            "name": "Velora",
+            "href": "https://sheetalbatra.com/collections/velora"
+          },
+          {
+            "name": "Ruhaaniyat",
+            "href": "https://sheetalbatra.com/collections/ruhaaniyat"
+          },
+          {
+            "name": "Kaarigari",
+            "href": "https://sheetalbatra.com/collections/kaarigari"
+          },
+          {
+            "name": "Mehnoor",
+            "href": "https://sheetalbatra.com/collections/mehnoor"
+          },
+          {
+            "name": "Sitaara",
+            "href": "https://sheetalbatra.com/collections/sitaara"
+          },
+          {
+            "name": "Rangreza",
+            "href": "https://sheetalbatra.com/collections/rangreza-spring-summer"
+          },
+          {
+            "name": "Jashn-e-Firozah",
+            "href": "https://sheetalbatra.com/collections/jashn-e-firozah-all"
+          },
+          {
+            "name": "Mogra",
+            "href": "https://sheetalbatra.com/collections/mogra"
+          },
+          {
+            "name": "Firozah",
+            "href": "https://sheetalbatra.com/collections/firozah"
+          },
+          {
+            "name": "All Products",
+            "href": "https://sheetalbatra.com/collections/all/?sort_by=best-selling"
+          }
+        ]
+      },
+      {
+        "name": "Shop By Craft",
+        "links": [
+          {
+            "name": "Kashmiri Tilla",
+            "href": "https://sheetalbatra.com/collections/kashmiri-embroidery"
+          },
+          {
+            "name": "Gota Patti",
+            "href": "https://sheetalbatra.com/collections/gota-patti"
+          },
+          {
+            "name": "Dabka Zardozi",
+            "href": "https://sheetalbatra.com/collections/handcrafted"
+          },
+          {
+            "name": "Dori Embroidery",
+            "href": "https://sheetalbatra.com/collections/dori-embroidery"
+          },
+          {
+            "name": "Parsi Gara",
+            "href": "https://sheetalbatra.com/collections/parsi-gara"
+          },
+          {
+            "name": "Bandhani",
+            "href": "https://sheetalbatra.com/collections/bandhani"
+          },
+          {
+            "name": "Kirandori",
+            "href": "https://sheetalbatra.com/collections/kirandori"
+          }
+        ]
+      },
+      {
+        "name": "SB Signature Colours",
+        "links": [
+          {
+            "name": "Daisy Ivory",
+            "href": "https://sheetalbatra.com/collections/daisy-ivory"
+          },
+          {
+            "name": "Burnt Orange",
+            "href": "https://sheetalbatra.com/collections/burnt-orange"
+          },
+          {
+            "name": "Heirloom Mustard",
+            "href": "https://sheetalbatra.com/collections/heirloom-mustard"
+          },
+          {
+            "name": "Rani Hotpink",
+            "href": "https://sheetalbatra.com/collections/rani-hotpink"
+          },
+          {
+            "name": "Lemon Yellow",
+            "href": "https://sheetalbatra.com/collections/lemon-yellow"
+          },
+          {
+            "name": "Shop All Pastels",
+            "href": "https://sheetalbatra.com/collections/pastels"
+          },
+          {
+            "name": "Shop All Festive Hues",
+            "href": "https://sheetalbatra.com/collections/shop-festive-must-haves"
+          }
+        ]
+      },
+      {
+        "name": "Shop By Festive",
+        "links": [
+          {
+            "name": "Bhai Dooj",
+            "href": "https://sheetalbatra.com/collections/bhai-dooj"
+          }
+        ]
+      }
+    ]
+  },
+  "collectors_sale": {
+    "visible": false,
+    "heading": "The Collector's Sale",
+    "ribbon_text": "Collector's Sale",
+    "link_text": "View all products",
+    "destination_link": "",
+    "product_ids": []
+  },
+  "whatsapp_contact": {
+    "phone": "+91 99741 30999"
+  },
+  "welcome_popup": {
+    "visible": false,
+    "heading": "Sign Up & Get ₹1,000 Off Your First Order",
+    "text": "Welcome to Bobby Suthar. Discover new collections, exclusive offers and occasionwear made for you.",
+    "image": "/images/bobby-hero-DPB06370.JPG",
+    "button_text": "Join the Bobby Suthar Family",
+    "privacy_link": "",
+    "terms_link": ""
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "hero": [
+    1536,
+    1024
+  ],
+  "category-home": [
+    1448,
+    1086
+  ],
+  "category-dining": [
+    1448,
+    1086
+  ],
+  "category-candles": [
+    1448,
+    1086
+  ],
+  "category-textiles": [
+    1448,
+    1086
+  ],
+  "category-bath": [
+    1448,
+    1086
+  ],
+  "category-stationery": [
+    1448,
+    1086
+  ],
+  "category-jewelry": [
+    1448,
+    1086
+  ],
+  "category-bags": [
+    1448,
+    1086
+  ],
+  "brand-hearth": [
+    1983,
+    793
+  ],
+  "brand-willow": [
+    1983,
+    793
+  ],
+  "brand-linden": [
+    1983,
+    793
+  ],
+  "buyer-banner": [
+    2048,
+    768
+  ],
+  "seller-banner": [
+    2048,
+    768
+  ],
+  "ready-still-life": [
+    2172,
+    724
+  ],
+  "signup-laptop": [
+    1200,
+    1024
+  ],
+  "erp-dashboard": [
+    1400,
+    610
+  ],
+  "product-mug": [
+    1254,
+    1254
+  ],
+  "product-candle": [
+    1254,
+    1254
+  ],
+  "product-throw": [
+    1254,
+    1254
+  ],
+  "product-earrings": [
+    1254,
+    1254
+  ],
+  "product-wash": [
+    1254,
+    1254
+  ],
+  "product-notebook": [
+    1254,
+    1254
+  ],
+  "brand-vicky": [
+    2172,
+    724
+  ],
+  "brand-bobby": [
+    1942,
+    809
+  ]
+}

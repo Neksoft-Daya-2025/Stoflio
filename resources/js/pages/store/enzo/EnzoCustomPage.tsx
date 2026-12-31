@@ -1,0 +1,3 @@
+import { Head } from '@inertiajs/react';
+import StoreLayout from '@/layouts/StoreLayout';
+export default function Page({store,page,customPages,storeContent,isLoggedIn=false}:any){return <StoreLayout storeId={store.id} storeName={store.name} logo={store.logo} store={store} theme="enzo" customPages={customPages} storeContent={storeContent} isLoggedIn={isLoggedIn}><Head title={`${page.meta_title||page.title} · ${store.name}`}/><main className="enzo-container py-12 space-y-8"><h1 className="text-4xl">{page.title}</h1><div className="prose max-w-none" dangerouslySetInnerHTML={{__html:page.content}}/></main></StoreLayout>;}

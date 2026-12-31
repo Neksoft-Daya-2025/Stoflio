@@ -1,0 +1,1 @@
+const a={wedding_image:"/images/bobby-occasions-v1/wedding.webp",reception_image:"",festive_image:"/images/bobby-occasions-v1/festive.webp",navrang_image:"/images/bobby-occasions-v1/navrang.webp"};function t(e){const n=e&&typeof e=="object"?e:{},o={...a};for(const i of Object.keys(o)){const s=n[i];typeof s=="string"&&s.trim()&&(o[i]=s.trim())}return o}export{a,t as o};

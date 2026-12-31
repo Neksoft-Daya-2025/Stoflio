@@ -1,0 +1,1 @@
+import{j as e}from"./ui-BcacC5BV.js";import{i as t}from"./app-C3I_PEiJ.js";function m({children:n,className:i}){return e.jsx("span",{className:t("inline-flex items-center rounded-md px-2 py-1 text-xs font-medium ring-1 ring-inset bg-zinc-50 text-zinc-700 ring-zinc-600/20",i),children:n})}export{m as B};

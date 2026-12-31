@@ -1,0 +1,10 @@
+<?php
+namespace App\Http\Controllers;
+use App\Models\BusinessDocument as Doc;
+use App\Support\FixedDecimal as Decimal;
+use Illuminate\Http\Request;
+use Inertia\Inertia;
+class BusinessLedgerController extends BusinessDocumentController {
+ public function ledger(Request $r){$store=$this->store($r);$v=$r->validate(['account'=>'nullable|integer','from'=>'nullable|date_format:Y-m-d','to'=>'nullable|date_format:Y-m-d|after_or_equal:from']);$accounts=Doc::where('store_id',$store->id)->where('type','account')->get()->sortBy(fn($a)=>$a->payload['code'])->values();$account=isset($v['account'])?$accounts->firstWhere('id',(int)$v['account']):$accounts->first();abort_unless($account,404);$from=$v['from']??now()->startOfYear()->toDateString();$to=$v['to']??now()->toDateString();$entries=Doc::where('store_id',$store->id)->where('type','journal')->get()->keyBy('external_id');$lines=Doc::where('store_id',$store->id)->where('type','journal-line')->get()->filter(fn($l)=>(string)($l->payload['account_id']??'')===$account->external_id&&empty($l->payload['deleted_at']))->sortBy(function($l)use($entries){$e=$entries[$l->payload['entry_id']]??null;return ($e?->payload['entry_date']??'').'|'.($e?->payload['created_at']??'').'|'.$l->id;});$opening=0;$rows=[];$running=0;foreach($lines as $l){$p=$l->payload;$e=$entries[$p['entry_id']]??null;if(!$e||!empty($e->payload['deleted_at']))continue;$date=$e->payload['entry_date'];$d=Decimal::units($p['debit']);$c=Decimal::units($p['credit']);if($date<$from){$opening+=$d-$c;$running=$opening;continue;}if($date>$to)continue;$running+=$d-$c;$rows[]=['id'=>$l->id,'journal_id'=>$e->id,'date'=>$date,'reference'=>$e->payload['reference']??$e->external_id,'memo'=>$p['memo']??'','debit'=>Decimal::format($d),'credit'=>Decimal::format($c),'balance'=>Decimal::format($running)];}return Inertia::render('business/ledger',['accounts'=>$accounts->map(fn($a)=>['id'=>$a->id,'code'=>$a->payload['code'],'name'=>$a->payload['name']]),'selectedAccount'=>$account->id,'from'=>$from,'to'=>$to,'opening'=>Decimal::format($opening),'closing'=>Decimal::format($running),'lines'=>$rows]);}
+}
+

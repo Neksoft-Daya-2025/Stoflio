@@ -1,0 +1,1 @@
+import{j as e}from"./ui-BcacC5BV.js";function n({children:s}){return e.jsx("div",{className:"fixed top-0 right-0 z-50 p-4 space-y-4 w-full max-w-xs pointer-events-none",children:e.jsx("div",{className:"pointer-events-auto",children:s})})}export{n as T};

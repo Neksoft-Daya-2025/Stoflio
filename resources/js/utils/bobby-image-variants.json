@@ -1,0 +1,706 @@
+{
+  "/images/bobby-complete-20261208/raw/1/DSC04133.webp": {
+    "detail": "/images/bobby-optimized-20261211/c40d15399d85ee1e-detail.webp",
+    "card": "/images/bobby-optimized-20261211/c40d15399d85ee1e-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/1/DSC04123.webp": {
+    "detail": "/images/bobby-optimized-20261211/0e139b8aebaebe61-detail.webp",
+    "card": "/images/bobby-optimized-20261211/0e139b8aebaebe61-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/1/DSC04122.webp": {
+    "detail": "/images/bobby-optimized-20261211/b39c74e4154bde9b-detail.webp",
+    "card": "/images/bobby-optimized-20261211/b39c74e4154bde9b-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/1/DSC04129.webp": {
+    "detail": "/images/bobby-optimized-20261211/2298a7cdd7df9885-detail.webp",
+    "card": "/images/bobby-optimized-20261211/2298a7cdd7df9885-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/1/DSC04144.webp": {
+    "detail": "/images/bobby-optimized-20261211/326595035272ee07-detail.webp",
+    "card": "/images/bobby-optimized-20261211/326595035272ee07-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/2/DSC04177.webp": {
+    "detail": "/images/bobby-optimized-20261211/ed6e5fd81d95689c-detail.webp",
+    "card": "/images/bobby-optimized-20261211/ed6e5fd81d95689c-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/2/DSC04207.webp": {
+    "detail": "/images/bobby-optimized-20261211/2c27f9d074fd7e66-detail.webp",
+    "card": "/images/bobby-optimized-20261211/2c27f9d074fd7e66-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/2/DSC04229.webp": {
+    "detail": "/images/bobby-optimized-20261211/a8b009b145397d18-detail.webp",
+    "card": "/images/bobby-optimized-20261211/a8b009b145397d18-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/2/DPB05918.webp": {
+    "detail": "/images/bobby-optimized-20261211/9f6c82be3874c05c-detail.webp",
+    "card": "/images/bobby-optimized-20261211/9f6c82be3874c05c-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/2/DSC04167.webp": {
+    "detail": "/images/bobby-optimized-20261211/14fbb57b5cec608d-detail.webp",
+    "card": "/images/bobby-optimized-20261211/14fbb57b5cec608d-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/3/DPB05978.webp": {
+    "detail": "/images/bobby-optimized-20261211/add94879ba86f080-detail.webp",
+    "card": "/images/bobby-optimized-20261211/add94879ba86f080-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/3/DPB05991.webp": {
+    "detail": "/images/bobby-optimized-20261211/8d14fcdb2cd00140-detail.webp",
+    "card": "/images/bobby-optimized-20261211/8d14fcdb2cd00140-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/3/DPB06048.webp": {
+    "detail": "/images/bobby-optimized-20261211/952aa9ef795fecd3-detail.webp",
+    "card": "/images/bobby-optimized-20261211/952aa9ef795fecd3-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/3/DSC04236.webp": {
+    "detail": "/images/bobby-optimized-20261211/0b0bc2a171a562f7-detail.webp",
+    "card": "/images/bobby-optimized-20261211/0b0bc2a171a562f7-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/3/DSC04276.webp": {
+    "detail": "/images/bobby-optimized-20261211/7358babe325ba56e-detail.webp",
+    "card": "/images/bobby-optimized-20261211/7358babe325ba56e-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/4/DSC04280.webp": {
+    "detail": "/images/bobby-optimized-20261211/79177fd8289c6d02-detail.webp",
+    "card": "/images/bobby-optimized-20261211/79177fd8289c6d02-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/4/DSC04304.webp": {
+    "detail": "/images/bobby-optimized-20261211/959e2ac8591442de-detail.webp",
+    "card": "/images/bobby-optimized-20261211/959e2ac8591442de-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/4/DSC04318.webp": {
+    "detail": "/images/bobby-optimized-20261211/d9ebf8883dc4bf0d-detail.webp",
+    "card": "/images/bobby-optimized-20261211/d9ebf8883dc4bf0d-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/4/DSC04334.webp": {
+    "detail": "/images/bobby-optimized-20261211/2a6eb9d09163e405-detail.webp",
+    "card": "/images/bobby-optimized-20261211/2a6eb9d09163e405-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/4/DSC04326.webp": {
+    "detail": "/images/bobby-optimized-20261211/c01eef5d7cc060f6-detail.webp",
+    "card": "/images/bobby-optimized-20261211/c01eef5d7cc060f6-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/5/DSC04380.webp": {
+    "detail": "/images/bobby-optimized-20261211/a3daa881984ed85d-detail.webp",
+    "card": "/images/bobby-optimized-20261211/a3daa881984ed85d-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/5/DPB06090.webp": {
+    "detail": "/images/bobby-optimized-20261211/57174c78c5fb3507-detail.webp",
+    "card": "/images/bobby-optimized-20261211/57174c78c5fb3507-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/5/DSC04393.webp": {
+    "detail": "/images/bobby-optimized-20261211/8d2d14e352408259-detail.webp",
+    "card": "/images/bobby-optimized-20261211/8d2d14e352408259-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/5/DSC04373.webp": {
+    "detail": "/images/bobby-optimized-20261211/3c993f36e64232f4-detail.webp",
+    "card": "/images/bobby-optimized-20261211/3c993f36e64232f4-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/5/DSC04414.webp": {
+    "detail": "/images/bobby-optimized-20261211/24c5314742658bb8-detail.webp",
+    "card": "/images/bobby-optimized-20261211/24c5314742658bb8-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/6/DSC04435.webp": {
+    "detail": "/images/bobby-optimized-20261211/96b430707af2a9b8-detail.webp",
+    "card": "/images/bobby-optimized-20261211/96b430707af2a9b8-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/6/DSC04444.webp": {
+    "detail": "/images/bobby-optimized-20261211/6d3a6ef7f1971884-detail.webp",
+    "card": "/images/bobby-optimized-20261211/6d3a6ef7f1971884-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/6/DSC04465.webp": {
+    "detail": "/images/bobby-optimized-20261211/d53743de655eb409-detail.webp",
+    "card": "/images/bobby-optimized-20261211/d53743de655eb409-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/6/DSC04453.webp": {
+    "detail": "/images/bobby-optimized-20261211/ae61c50295e00dac-detail.webp",
+    "card": "/images/bobby-optimized-20261211/ae61c50295e00dac-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/6/DPB06128.webp": {
+    "detail": "/images/bobby-optimized-20261211/089a5af1d6bcee0e-detail.webp",
+    "card": "/images/bobby-optimized-20261211/089a5af1d6bcee0e-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/7/DPB06138.webp": {
+    "detail": "/images/bobby-optimized-20261211/463e94940014eaac-detail.webp",
+    "card": "/images/bobby-optimized-20261211/463e94940014eaac-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/7/DSC04516.webp": {
+    "detail": "/images/bobby-optimized-20261211/ba1c35623662ee4a-detail.webp",
+    "card": "/images/bobby-optimized-20261211/ba1c35623662ee4a-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/7/DSC04548.webp": {
+    "detail": "/images/bobby-optimized-20261211/aaf82cf8ef639e90-detail.webp",
+    "card": "/images/bobby-optimized-20261211/aaf82cf8ef639e90-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/7/DSC04564.webp": {
+    "detail": "/images/bobby-optimized-20261211/9836b1e415d8653c-detail.webp",
+    "card": "/images/bobby-optimized-20261211/9836b1e415d8653c-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/7/DPB06170.webp": {
+    "detail": "/images/bobby-optimized-20261211/b67ff3746d8e65eb-detail.webp",
+    "card": "/images/bobby-optimized-20261211/b67ff3746d8e65eb-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/8/DPB06272.webp": {
+    "detail": "/images/bobby-optimized-20261211/7ebbff8dac622de0-detail.webp",
+    "card": "/images/bobby-optimized-20261211/7ebbff8dac622de0-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/8/DPB06220.webp": {
+    "detail": "/images/bobby-optimized-20261211/fc7f0b25f0114e03-detail.webp",
+    "card": "/images/bobby-optimized-20261211/fc7f0b25f0114e03-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/8/DSC04589.webp": {
+    "detail": "/images/bobby-optimized-20261211/fa21fc711b2067d8-detail.webp",
+    "card": "/images/bobby-optimized-20261211/fa21fc711b2067d8-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/8/DSC04613.webp": {
+    "detail": "/images/bobby-optimized-20261211/2af7c17960ce1f4e-detail.webp",
+    "card": "/images/bobby-optimized-20261211/2af7c17960ce1f4e-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/8/DPB06260.webp": {
+    "detail": "/images/bobby-optimized-20261211/5c213b29ec296ef2-detail.webp",
+    "card": "/images/bobby-optimized-20261211/5c213b29ec296ef2-card.webp"
+  },
+  "/images/bobby-complete-20261208/edited/DSC04618.webp": {
+    "detail": "/images/bobby-optimized-20261211/7a9503d1e30e3fc9-detail.webp",
+    "card": "/images/bobby-optimized-20261211/7a9503d1e30e3fc9-card.webp"
+  },
+  "/images/bobby-complete-20261208/edited/DSC04657.webp": {
+    "detail": "/images/bobby-optimized-20261211/236f191a9aa4c9de-detail.webp",
+    "card": "/images/bobby-optimized-20261211/236f191a9aa4c9de-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/9/DSC04667.webp": {
+    "detail": "/images/bobby-optimized-20261211/be3f6fff1c5b8b4b-detail.webp",
+    "card": "/images/bobby-optimized-20261211/be3f6fff1c5b8b4b-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/9/DSC04653.webp": {
+    "detail": "/images/bobby-optimized-20261211/b27e47b7a0e2ef5a-detail.webp",
+    "card": "/images/bobby-optimized-20261211/b27e47b7a0e2ef5a-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/9/DPB06346.webp": {
+    "detail": "/images/bobby-optimized-20261211/4559d6cf58a14112-detail.webp",
+    "card": "/images/bobby-optimized-20261211/4559d6cf58a14112-card.webp"
+  },
+  "/images/bobby-complete-20261208/edited/DPB06419.webp": {
+    "detail": "/images/bobby-optimized-20261211/228d21fed94842c7-detail.webp",
+    "card": "/images/bobby-optimized-20261211/228d21fed94842c7-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/10/DPB06453.webp": {
+    "detail": "/images/bobby-optimized-20261211/4f1b85719436f34d-detail.webp",
+    "card": "/images/bobby-optimized-20261211/4f1b85719436f34d-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/10/DSC04732.webp": {
+    "detail": "/images/bobby-optimized-20261211/021a49e7a7d206ca-detail.webp",
+    "card": "/images/bobby-optimized-20261211/021a49e7a7d206ca-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/10/DSC04724.webp": {
+    "detail": "/images/bobby-optimized-20261211/51e8d53bf9ac821d-detail.webp",
+    "card": "/images/bobby-optimized-20261211/51e8d53bf9ac821d-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/10/DPB06431.webp": {
+    "detail": "/images/bobby-optimized-20261211/938162069fc24192-detail.webp",
+    "card": "/images/bobby-optimized-20261211/938162069fc24192-card.webp"
+  },
+  "/images/bobby-complete-20261208/edited/DPB06460.webp": {
+    "detail": "/images/bobby-optimized-20261211/4becf171c975f58e-detail.webp",
+    "card": "/images/bobby-optimized-20261211/4becf171c975f58e-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/11/DPB06468.webp": {
+    "detail": "/images/bobby-optimized-20261211/57851393195ec322-detail.webp",
+    "card": "/images/bobby-optimized-20261211/57851393195ec322-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/11/DSC04783.webp": {
+    "detail": "/images/bobby-optimized-20261211/337e7bd95852b35f-detail.webp",
+    "card": "/images/bobby-optimized-20261211/337e7bd95852b35f-card.webp"
+  },
+  "/images/bobby-complete-20261208/edited/DSC04794.webp": {
+    "detail": "/images/bobby-optimized-20261211/2f3cafe10e7eadcc-detail.webp",
+    "card": "/images/bobby-optimized-20261211/2f3cafe10e7eadcc-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/11/DPB06499.webp": {
+    "detail": "/images/bobby-optimized-20261211/d6cc87e53b1adbd8-detail.webp",
+    "card": "/images/bobby-optimized-20261211/d6cc87e53b1adbd8-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/12/DSC04811.webp": {
+    "detail": "/images/bobby-optimized-20261211/7f7819809eb17a2a-detail.webp",
+    "card": "/images/bobby-optimized-20261211/7f7819809eb17a2a-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/12/DSC04816.webp": {
+    "detail": "/images/bobby-optimized-20261211/680705cb3bb1f432-detail.webp",
+    "card": "/images/bobby-optimized-20261211/680705cb3bb1f432-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/12/DSC04844.webp": {
+    "detail": "/images/bobby-optimized-20261211/4991e4c0fc104087-detail.webp",
+    "card": "/images/bobby-optimized-20261211/4991e4c0fc104087-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/12/DSC04830.webp": {
+    "detail": "/images/bobby-optimized-20261211/a1d7a0cc8e9e4919-detail.webp",
+    "card": "/images/bobby-optimized-20261211/a1d7a0cc8e9e4919-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/12/DSC04835.webp": {
+    "detail": "/images/bobby-optimized-20261211/d68476be4e0c92d7-detail.webp",
+    "card": "/images/bobby-optimized-20261211/d68476be4e0c92d7-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/13/DSC04862.webp": {
+    "detail": "/images/bobby-optimized-20261211/5f8ef40f69fb953d-detail.webp",
+    "card": "/images/bobby-optimized-20261211/5f8ef40f69fb953d-card.webp"
+  },
+  "/images/bobby-complete-20261208/edited/DSC04847.webp": {
+    "detail": "/images/bobby-optimized-20261211/ed02a70aa6cd1b5e-detail.webp",
+    "card": "/images/bobby-optimized-20261211/ed02a70aa6cd1b5e-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/13/DSC04882.webp": {
+    "detail": "/images/bobby-optimized-20261211/78eb121c9705f6a1-detail.webp",
+    "card": "/images/bobby-optimized-20261211/78eb121c9705f6a1-card.webp"
+  },
+  "/images/bobby-complete-20261208/edited/DPB06573.webp": {
+    "detail": "/images/bobby-optimized-20261211/00beac5fdd55aca3-detail.webp",
+    "card": "/images/bobby-optimized-20261211/00beac5fdd55aca3-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/13/DSC04848.webp": {
+    "detail": "/images/bobby-optimized-20261211/3d4e536d4c271b16-detail.webp",
+    "card": "/images/bobby-optimized-20261211/3d4e536d4c271b16-card.webp"
+  },
+  "/images/bobby-complete-20261208/edited/DSC04911.webp": {
+    "detail": "/images/bobby-optimized-20261211/97ab0330dab6dfdc-detail.webp",
+    "card": "/images/bobby-optimized-20261211/97ab0330dab6dfdc-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/14/DSC04920.webp": {
+    "detail": "/images/bobby-optimized-20261211/6d31e89f3ccc5153-detail.webp",
+    "card": "/images/bobby-optimized-20261211/6d31e89f3ccc5153-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/14/DSC05005.webp": {
+    "detail": "/images/bobby-optimized-20261211/845902134964e2ec-detail.webp",
+    "card": "/images/bobby-optimized-20261211/845902134964e2ec-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/14/DSC04958.webp": {
+    "detail": "/images/bobby-optimized-20261211/6ede337b21b04bc6-detail.webp",
+    "card": "/images/bobby-optimized-20261211/6ede337b21b04bc6-card.webp"
+  },
+  "/images/bobby-complete-20261208/edited/DSC04978.webp": {
+    "detail": "/images/bobby-optimized-20261211/a2f76e7d9f09d4a3-detail.webp",
+    "card": "/images/bobby-optimized-20261211/a2f76e7d9f09d4a3-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/15/DSC05011.webp": {
+    "detail": "/images/bobby-optimized-20261211/a127bb7015bbc703-detail.webp",
+    "card": "/images/bobby-optimized-20261211/a127bb7015bbc703-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/15/DPB06611.webp": {
+    "detail": "/images/bobby-optimized-20261211/a325c398d61d5373-detail.webp",
+    "card": "/images/bobby-optimized-20261211/a325c398d61d5373-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/15/DSC05029.webp": {
+    "detail": "/images/bobby-optimized-20261211/a2893a0e860a6daa-detail.webp",
+    "card": "/images/bobby-optimized-20261211/a2893a0e860a6daa-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/15/DSC05037.webp": {
+    "detail": "/images/bobby-optimized-20261211/3d710b65600e74f6-detail.webp",
+    "card": "/images/bobby-optimized-20261211/3d710b65600e74f6-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/15/DSC05017.webp": {
+    "detail": "/images/bobby-optimized-20261211/d4df618cb044317f-detail.webp",
+    "card": "/images/bobby-optimized-20261211/d4df618cb044317f-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/16/DSC05058.webp": {
+    "detail": "/images/bobby-optimized-20261211/b56d442848442bbe-detail.webp",
+    "card": "/images/bobby-optimized-20261211/b56d442848442bbe-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/16/DSC05053.webp": {
+    "detail": "/images/bobby-optimized-20261211/8e82014e64f12528-detail.webp",
+    "card": "/images/bobby-optimized-20261211/8e82014e64f12528-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/16/DSC05063.webp": {
+    "detail": "/images/bobby-optimized-20261211/2e421ee5b5f5f9a0-detail.webp",
+    "card": "/images/bobby-optimized-20261211/2e421ee5b5f5f9a0-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/16/DSC05048.webp": {
+    "detail": "/images/bobby-optimized-20261211/00ef6f22759b1317-detail.webp",
+    "card": "/images/bobby-optimized-20261211/00ef6f22759b1317-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/16/DSC05071.webp": {
+    "detail": "/images/bobby-optimized-20261211/50dbe19da1940b0b-detail.webp",
+    "card": "/images/bobby-optimized-20261211/50dbe19da1940b0b-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/17/DSC05132.webp": {
+    "detail": "/images/bobby-optimized-20261211/481b68f5ba4f8472-detail.webp",
+    "card": "/images/bobby-optimized-20261211/481b68f5ba4f8472-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/17/DSC05128.webp": {
+    "detail": "/images/bobby-optimized-20261211/a8af46a8481b6bf9-detail.webp",
+    "card": "/images/bobby-optimized-20261211/a8af46a8481b6bf9-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/17/DSC05097.webp": {
+    "detail": "/images/bobby-optimized-20261211/762d98844a002237-detail.webp",
+    "card": "/images/bobby-optimized-20261211/762d98844a002237-card.webp"
+  },
+  "/images/bobby-complete-20261208/edited/DSC05118.webp": {
+    "detail": "/images/bobby-optimized-20261211/b43575d7a4d4fe6a-detail.webp",
+    "card": "/images/bobby-optimized-20261211/b43575d7a4d4fe6a-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/17/DSC05162.webp": {
+    "detail": "/images/bobby-optimized-20261211/c798354beb1b4a6c-detail.webp",
+    "card": "/images/bobby-optimized-20261211/c798354beb1b4a6c-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/18/DSC05206.webp": {
+    "detail": "/images/bobby-optimized-20261211/08357da0b56054d1-detail.webp",
+    "card": "/images/bobby-optimized-20261211/08357da0b56054d1-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/18/DSC05179.webp": {
+    "detail": "/images/bobby-optimized-20261211/d75daed3ea5da7db-detail.webp",
+    "card": "/images/bobby-optimized-20261211/d75daed3ea5da7db-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/18/DSC05218.webp": {
+    "detail": "/images/bobby-optimized-20261211/c4a14cf12883b978-detail.webp",
+    "card": "/images/bobby-optimized-20261211/c4a14cf12883b978-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/18/DSC05199.webp": {
+    "detail": "/images/bobby-optimized-20261211/2081b38e9e7e2757-detail.webp",
+    "card": "/images/bobby-optimized-20261211/2081b38e9e7e2757-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/18/DSC05227.webp": {
+    "detail": "/images/bobby-optimized-20261211/26db779efb425278-detail.webp",
+    "card": "/images/bobby-optimized-20261211/26db779efb425278-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/19/DSC05238.webp": {
+    "detail": "/images/bobby-optimized-20261211/54d06b37eda37ce2-detail.webp",
+    "card": "/images/bobby-optimized-20261211/54d06b37eda37ce2-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/19/DSC05243.webp": {
+    "detail": "/images/bobby-optimized-20261211/1acdf00857641f65-detail.webp",
+    "card": "/images/bobby-optimized-20261211/1acdf00857641f65-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/19/DSC05263.webp": {
+    "detail": "/images/bobby-optimized-20261211/881af320f346dc5d-detail.webp",
+    "card": "/images/bobby-optimized-20261211/881af320f346dc5d-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/19/DSC05246.webp": {
+    "detail": "/images/bobby-optimized-20261211/359beeaf20e0d092-detail.webp",
+    "card": "/images/bobby-optimized-20261211/359beeaf20e0d092-card.webp"
+  },
+  "/images/bobby-complete-20261208/edited/DSC05271.webp": {
+    "detail": "/images/bobby-optimized-20261211/985eccbd9c0fdf53-detail.webp",
+    "card": "/images/bobby-optimized-20261211/985eccbd9c0fdf53-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/20/DSC05325.webp": {
+    "detail": "/images/bobby-optimized-20261211/0f3db1152f2d377c-detail.webp",
+    "card": "/images/bobby-optimized-20261211/0f3db1152f2d377c-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/20/DSC05341.webp": {
+    "detail": "/images/bobby-optimized-20261211/d8b654e6f306331f-detail.webp",
+    "card": "/images/bobby-optimized-20261211/d8b654e6f306331f-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/20/DSC05345.webp": {
+    "detail": "/images/bobby-optimized-20261211/452e838143466c28-detail.webp",
+    "card": "/images/bobby-optimized-20261211/452e838143466c28-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/20/DSC05285.webp": {
+    "detail": "/images/bobby-optimized-20261211/4c56b81fcf0189cc-detail.webp",
+    "card": "/images/bobby-optimized-20261211/4c56b81fcf0189cc-card.webp"
+  },
+  "/images/bobby-complete-20261208/edited/DSC05306.webp": {
+    "detail": "/images/bobby-optimized-20261211/2945deef823ff021-detail.webp",
+    "card": "/images/bobby-optimized-20261211/2945deef823ff021-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/21/DSC05361.webp": {
+    "detail": "/images/bobby-optimized-20261211/fe6383805af07f0e-detail.webp",
+    "card": "/images/bobby-optimized-20261211/fe6383805af07f0e-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/21/DSC05347.webp": {
+    "detail": "/images/bobby-optimized-20261211/dd2bc946f2a2f92d-detail.webp",
+    "card": "/images/bobby-optimized-20261211/dd2bc946f2a2f92d-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/21/DSC05375.webp": {
+    "detail": "/images/bobby-optimized-20261211/a4e8e7ed3e354298-detail.webp",
+    "card": "/images/bobby-optimized-20261211/a4e8e7ed3e354298-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/21/DSC05383.webp": {
+    "detail": "/images/bobby-optimized-20261211/7efddabb173d9ae2-detail.webp",
+    "card": "/images/bobby-optimized-20261211/7efddabb173d9ae2-card.webp"
+  },
+  "/images/bobby-complete-20261208/raw/21/DSC05399.webp": {
+    "detail": "/images/bobby-optimized-20261211/706010f0a05c249b-detail.webp",
+    "card": "/images/bobby-optimized-20261211/706010f0a05c249b-card.webp"
+  },
+  "/images/bobby-curated-20261211/407-1.webp": {
+    "detail": "/images/bobby-optimized-20261211/2ba544c3a146ea32-detail.webp",
+    "card": "/images/bobby-optimized-20261211/2ba544c3a146ea32-card.webp"
+  },
+  "/images/bobby-curated-20261211/407-2.webp": {
+    "detail": "/images/bobby-optimized-20261211/3763b92940510b63-detail.webp",
+    "card": "/images/bobby-optimized-20261211/3763b92940510b63-card.webp"
+  },
+  "/images/bobby-curated-20261211/407-3.webp": {
+    "detail": "/images/bobby-optimized-20261211/4d21fe26c4bad7e6-detail.webp",
+    "card": "/images/bobby-optimized-20261211/4d21fe26c4bad7e6-card.webp"
+  },
+  "/images/bobby-curated-20261211/407-4.webp": {
+    "detail": "/images/bobby-optimized-20261211/b0e12b3f300d795a-detail.webp",
+    "card": "/images/bobby-optimized-20261211/b0e12b3f300d795a-card.webp"
+  },
+  "/images/bobby-curated-20261211/407-5.webp": {
+    "detail": "/images/bobby-optimized-20261211/e2a39ae182a2c12a-detail.webp",
+    "card": "/images/bobby-optimized-20261211/e2a39ae182a2c12a-card.webp"
+  },
+  "/images/bobby-curated-20261211/408-1.webp": {
+    "detail": "/images/bobby-optimized-20261211/e0fda46e478e8251-detail.webp",
+    "card": "/images/bobby-optimized-20261211/e0fda46e478e8251-card.webp"
+  },
+  "/images/bobby-curated-20261211/408-2.webp": {
+    "detail": "/images/bobby-optimized-20261211/3b7473c335b9b07b-detail.webp",
+    "card": "/images/bobby-optimized-20261211/3b7473c335b9b07b-card.webp"
+  },
+  "/images/bobby-curated-20261211/408-3.webp": {
+    "detail": "/images/bobby-optimized-20261211/77541207f2379a45-detail.webp",
+    "card": "/images/bobby-optimized-20261211/77541207f2379a45-card.webp"
+  },
+  "/images/bobby-curated-20261211/408-4.webp": {
+    "detail": "/images/bobby-optimized-20261211/707b65f8ae7eaacf-detail.webp",
+    "card": "/images/bobby-optimized-20261211/707b65f8ae7eaacf-card.webp"
+  },
+  "/images/bobby-curated-20261211/408-5.webp": {
+    "detail": "/images/bobby-optimized-20261211/5aee8f9c9f7845bc-detail.webp",
+    "card": "/images/bobby-optimized-20261211/5aee8f9c9f7845bc-card.webp"
+  },
+  "/images/bobby-curated-20261211/409-1.webp": {
+    "detail": "/images/bobby-optimized-20261211/bea7917c4948f205-detail.webp",
+    "card": "/images/bobby-optimized-20261211/bea7917c4948f205-card.webp"
+  },
+  "/images/bobby-curated-20261211/409-2.webp": {
+    "detail": "/images/bobby-optimized-20261211/704e1d7ed7849223-detail.webp",
+    "card": "/images/bobby-optimized-20261211/704e1d7ed7849223-card.webp"
+  },
+  "/images/bobby-curated-20261211/409-3.webp": {
+    "detail": "/images/bobby-optimized-20261211/cbf240b4f17e2af6-detail.webp",
+    "card": "/images/bobby-optimized-20261211/cbf240b4f17e2af6-card.webp"
+  },
+  "/images/bobby-curated-20261211/409-4.webp": {
+    "detail": "/images/bobby-optimized-20261211/13b2f880525e00ff-detail.webp",
+    "card": "/images/bobby-optimized-20261211/13b2f880525e00ff-card.webp"
+  },
+  "/images/bobby-curated-20261211/409-5.webp": {
+    "detail": "/images/bobby-optimized-20261211/82b950e063b5a21a-detail.webp",
+    "card": "/images/bobby-optimized-20261211/82b950e063b5a21a-card.webp"
+  },
+  "/images/bobby-curated-20261211/410-1.webp": {
+    "detail": "/images/bobby-optimized-20261211/da89c743927ff1cb-detail.webp",
+    "card": "/images/bobby-optimized-20261211/da89c743927ff1cb-card.webp"
+  },
+  "/images/bobby-curated-20261211/410-2.webp": {
+    "detail": "/images/bobby-optimized-20261211/5700157b3c8ba683-detail.webp",
+    "card": "/images/bobby-optimized-20261211/5700157b3c8ba683-card.webp"
+  },
+  "/images/bobby-curated-20261211/410-3.webp": {
+    "detail": "/images/bobby-optimized-20261211/944c76a669493176-detail.webp",
+    "card": "/images/bobby-optimized-20261211/944c76a669493176-card.webp"
+  },
+  "/images/bobby-curated-20261211/410-4.webp": {
+    "detail": "/images/bobby-optimized-20261211/b4a41c47ac07665a-detail.webp",
+    "card": "/images/bobby-optimized-20261211/b4a41c47ac07665a-card.webp"
+  },
+  "/images/bobby-curated-20261211/410-5.webp": {
+    "detail": "/images/bobby-optimized-20261211/ee7135aec18c4818-detail.webp",
+    "card": "/images/bobby-optimized-20261211/ee7135aec18c4818-card.webp"
+  },
+  "/images/bobby-curated-20261211/411-1.webp": {
+    "detail": "/images/bobby-optimized-20261211/f307bfae474a3520-detail.webp",
+    "card": "/images/bobby-optimized-20261211/f307bfae474a3520-card.webp"
+  },
+  "/images/bobby-curated-20261211/411-2.webp": {
+    "detail": "/images/bobby-optimized-20261211/cabcf9fac4473e0c-detail.webp",
+    "card": "/images/bobby-optimized-20261211/cabcf9fac4473e0c-card.webp"
+  },
+  "/images/bobby-curated-20261211/411-3.webp": {
+    "detail": "/images/bobby-optimized-20261211/146c40643f757d3b-detail.webp",
+    "card": "/images/bobby-optimized-20261211/146c40643f757d3b-card.webp"
+  },
+  "/images/bobby-curated-20261211/411-4.webp": {
+    "detail": "/images/bobby-optimized-20261211/cfcec60da52eea9c-detail.webp",
+    "card": "/images/bobby-optimized-20261211/cfcec60da52eea9c-card.webp"
+  },
+  "/images/bobby-curated-20261211/411-5.webp": {
+    "detail": "/images/bobby-optimized-20261211/f055ffa7e469c3be-detail.webp",
+    "card": "/images/bobby-optimized-20261211/f055ffa7e469c3be-card.webp"
+  },
+  "/images/bobby-curated-20261211/412-1.webp": {
+    "detail": "/images/bobby-optimized-20261211/b2032a599ee885e8-detail.webp",
+    "card": "/images/bobby-optimized-20261211/b2032a599ee885e8-card.webp"
+  },
+  "/images/bobby-curated-20261211/412-2.webp": {
+    "detail": "/images/bobby-optimized-20261211/91e449b89a093e0c-detail.webp",
+    "card": "/images/bobby-optimized-20261211/91e449b89a093e0c-card.webp"
+  },
+  "/images/bobby-curated-20261211/412-3.webp": {
+    "detail": "/images/bobby-optimized-20261211/28f6c41286bc081c-detail.webp",
+    "card": "/images/bobby-optimized-20261211/28f6c41286bc081c-card.webp"
+  },
+  "/images/bobby-curated-20261211/412-4.webp": {
+    "detail": "/images/bobby-optimized-20261211/5a8f029789778431-detail.webp",
+    "card": "/images/bobby-optimized-20261211/5a8f029789778431-card.webp"
+  },
+  "/images/bobby-curated-20261211/412-5.webp": {
+    "detail": "/images/bobby-optimized-20261211/b061b4f441080c5c-detail.webp",
+    "card": "/images/bobby-optimized-20261211/b061b4f441080c5c-card.webp"
+  },
+  "/images/bobby-curated-20261211/413-1.webp": {
+    "detail": "/images/bobby-optimized-20261211/cdceb51e3de1877d-detail.webp",
+    "card": "/images/bobby-optimized-20261211/cdceb51e3de1877d-card.webp"
+  },
+  "/images/bobby-curated-20261211/413-2.webp": {
+    "detail": "/images/bobby-optimized-20261211/dbf1425a456eb195-detail.webp",
+    "card": "/images/bobby-optimized-20261211/dbf1425a456eb195-card.webp"
+  },
+  "/images/bobby-curated-20261211/413-3.webp": {
+    "detail": "/images/bobby-optimized-20261211/efc00be3f094f2e2-detail.webp",
+    "card": "/images/bobby-optimized-20261211/efc00be3f094f2e2-card.webp"
+  },
+  "/images/bobby-curated-20261211/413-4.webp": {
+    "detail": "/images/bobby-optimized-20261211/ba8574ea8123c41d-detail.webp",
+    "card": "/images/bobby-optimized-20261211/ba8574ea8123c41d-card.webp"
+  },
+  "/images/bobby-curated-20261211/413-5.webp": {
+    "detail": "/images/bobby-optimized-20261211/8f0d9d563a006254-detail.webp",
+    "card": "/images/bobby-optimized-20261211/8f0d9d563a006254-card.webp"
+  },
+  "/images/bobby-curated-20261211/414-1.webp": {
+    "detail": "/images/bobby-optimized-20261211/a3ef4235bde4599f-detail.webp",
+    "card": "/images/bobby-optimized-20261211/a3ef4235bde4599f-card.webp"
+  },
+  "/images/bobby-curated-20261211/414-2.webp": {
+    "detail": "/images/bobby-optimized-20261211/26f51c312e779345-detail.webp",
+    "card": "/images/bobby-optimized-20261211/26f51c312e779345-card.webp"
+  },
+  "/images/bobby-curated-20261211/414-3.webp": {
+    "detail": "/images/bobby-optimized-20261211/53e945f2f14aa327-detail.webp",
+    "card": "/images/bobby-optimized-20261211/53e945f2f14aa327-card.webp"
+  },
+  "/images/bobby-curated-20261211/414-4.webp": {
+    "detail": "/images/bobby-optimized-20261211/9a01b7a214f457f1-detail.webp",
+    "card": "/images/bobby-optimized-20261211/9a01b7a214f457f1-card.webp"
+  },
+  "/images/bobby-curated-20261211/414-5.webp": {
+    "detail": "/images/bobby-optimized-20261211/cdec0fff335ab573-detail.webp",
+    "card": "/images/bobby-optimized-20261211/cdec0fff335ab573-card.webp"
+  },
+  "/images/bobby-curated-20261211/415-1.webp": {
+    "detail": "/images/bobby-optimized-20261211/fb4473437778f1a0-detail.webp",
+    "card": "/images/bobby-optimized-20261211/fb4473437778f1a0-card.webp"
+  },
+  "/images/bobby-curated-20261211/415-2.webp": {
+    "detail": "/images/bobby-optimized-20261211/f552b3f2086c7730-detail.webp",
+    "card": "/images/bobby-optimized-20261211/f552b3f2086c7730-card.webp"
+  },
+  "/images/bobby-curated-20261211/415-3.webp": {
+    "detail": "/images/bobby-optimized-20261211/8cfe0de135f4fb3f-detail.webp",
+    "card": "/images/bobby-optimized-20261211/8cfe0de135f4fb3f-card.webp"
+  },
+  "/images/bobby-curated-20261211/415-4.webp": {
+    "detail": "/images/bobby-optimized-20261211/84cea2a9b949611d-detail.webp",
+    "card": "/images/bobby-optimized-20261211/84cea2a9b949611d-card.webp"
+  },
+  "/images/bobby-curated-20261211/415-5.webp": {
+    "detail": "/images/bobby-optimized-20261211/6917740cfa2e52e4-detail.webp",
+    "card": "/images/bobby-optimized-20261211/6917740cfa2e52e4-card.webp"
+  },
+  "/images/bobby-curated-20261211/416-1.webp": {
+    "detail": "/images/bobby-optimized-20261211/f1dc5b8baff7f8c5-detail.webp",
+    "card": "/images/bobby-optimized-20261211/f1dc5b8baff7f8c5-card.webp"
+  },
+  "/images/bobby-curated-20261211/416-2.webp": {
+    "detail": "/images/bobby-optimized-20261211/422ecba5e5eb1cbe-detail.webp",
+    "card": "/images/bobby-optimized-20261211/422ecba5e5eb1cbe-card.webp"
+  },
+  "/images/bobby-curated-20261211/416-3.webp": {
+    "detail": "/images/bobby-optimized-20261211/223a63b59aeca664-detail.webp",
+    "card": "/images/bobby-optimized-20261211/223a63b59aeca664-card.webp"
+  },
+  "/images/bobby-curated-20261211/416-4.webp": {
+    "detail": "/images/bobby-optimized-20261211/05aa99b445749e6e-detail.webp",
+    "card": "/images/bobby-optimized-20261211/05aa99b445749e6e-card.webp"
+  },
+  "/images/bobby-curated-20261211/416-5.webp": {
+    "detail": "/images/bobby-optimized-20261211/e33ba633c3084caf-detail.webp",
+    "card": "/images/bobby-optimized-20261211/e33ba633c3084caf-card.webp"
+  },
+  "/images/bobby-curated-20261211/417-1.webp": {
+    "detail": "/images/bobby-optimized-20261211/7eeb709622b95c49-detail.webp",
+    "card": "/images/bobby-optimized-20261211/7eeb709622b95c49-card.webp"
+  },
+  "/images/bobby-curated-20261211/417-2.webp": {
+    "detail": "/images/bobby-optimized-20261211/687a59e038d21652-detail.webp",
+    "card": "/images/bobby-optimized-20261211/687a59e038d21652-card.webp"
+  },
+  "/images/bobby-curated-20261211/417-3.webp": {
+    "detail": "/images/bobby-optimized-20261211/f559564c8b969655-detail.webp",
+    "card": "/images/bobby-optimized-20261211/f559564c8b969655-card.webp"
+  },
+  "/images/bobby-curated-20261211/417-4.webp": {
+    "detail": "/images/bobby-optimized-20261211/b04bf56538e194a6-detail.webp",
+    "card": "/images/bobby-optimized-20261211/b04bf56538e194a6-card.webp"
+  },
+  "/images/bobby-curated-20261211/417-5.webp": {
+    "detail": "/images/bobby-optimized-20261211/ecc85e819d977ca5-detail.webp",
+    "card": "/images/bobby-optimized-20261211/ecc85e819d977ca5-card.webp"
+  },
+  "/images/bobby-curated-20261211/418-1.webp": {
+    "detail": "/images/bobby-optimized-20261211/e2fc9bc22a5c09a7-detail.webp",
+    "card": "/images/bobby-optimized-20261211/e2fc9bc22a5c09a7-card.webp"
+  },
+  "/images/bobby-curated-20261211/418-2.webp": {
+    "detail": "/images/bobby-optimized-20261211/0af108be4509d2a6-detail.webp",
+    "card": "/images/bobby-optimized-20261211/0af108be4509d2a6-card.webp"
+  },
+  "/images/bobby-curated-20261211/418-3.webp": {
+    "detail": "/images/bobby-optimized-20261211/9f1428a1558264f6-detail.webp",
+    "card": "/images/bobby-optimized-20261211/9f1428a1558264f6-card.webp"
+  },
+  "/images/bobby-curated-20261211/418-4.webp": {
+    "detail": "/images/bobby-optimized-20261211/83365d87096a9f36-detail.webp",
+    "card": "/images/bobby-optimized-20261211/83365d87096a9f36-card.webp"
+  },
+  "/images/bobby-curated-20261211/418-5.webp": {
+    "detail": "/images/bobby-optimized-20261211/efe59e659df6e3c3-detail.webp",
+    "card": "/images/bobby-optimized-20261211/efe59e659df6e3c3-card.webp"
+  },
+  "/images/bobby-day2-20261208/DPB07074.webp": {
+    "detail": "/images/bobby-optimized-20261211/f6009bd3015a6bfd-detail.webp",
+    "card": "/images/bobby-optimized-20261211/f6009bd3015a6bfd-card.webp"
+  },
+  "/images/bobby-day2-20261208/DPB07087.webp": {
+    "detail": "/images/bobby-optimized-20261211/d44c99fc92c95347-detail.webp",
+    "card": "/images/bobby-optimized-20261211/d44c99fc92c95347-card.webp"
+  },
+  "/images/bobby-day2-20261208/DPB07169.webp": {
+    "detail": "/images/bobby-optimized-20261211/c673e04e1d90a630-detail.webp",
+    "card": "/images/bobby-optimized-20261211/c673e04e1d90a630-card.webp"
+  },
+  "/images/bobby-day2-20261208/DPB07114.webp": {
+    "detail": "/images/bobby-optimized-20261211/240fab261a5454f6-detail.webp",
+    "card": "/images/bobby-optimized-20261211/240fab261a5454f6-card.webp"
+  },
+  "/images/bobby-day2-20261208/DPB07123.webp": {
+    "detail": "/images/bobby-optimized-20261211/a781bbce4f11af3f-detail.webp",
+    "card": "/images/bobby-optimized-20261211/a781bbce4f11af3f-card.webp"
+  },
+  "/images/bobby-day2-20261208/DPB06919.webp": {
+    "detail": "/images/bobby-optimized-20261211/8fdaab276b72dbef-detail.webp",
+    "card": "/images/bobby-optimized-20261211/8fdaab276b72dbef-card.webp"
+  },
+  "/images/bobby-day2-20261208/DPB06989.webp": {
+    "detail": "/images/bobby-optimized-20261211/07d914f19db50809-detail.webp",
+    "card": "/images/bobby-optimized-20261211/07d914f19db50809-card.webp"
+  },
+  "/images/bobby-day2-20261208/DPB06995.webp": {
+    "detail": "/images/bobby-optimized-20261211/d4d59592adcf1c82-detail.webp",
+    "card": "/images/bobby-optimized-20261211/d4d59592adcf1c82-card.webp"
+  },
+  "/images/bobby-day2-20261208/DPB07007.webp": {
+    "detail": "/images/bobby-optimized-20261211/e7ddd24871a3cc45-detail.webp",
+    "card": "/images/bobby-optimized-20261211/e7ddd24871a3cc45-card.webp"
+  },
+  "/images/bobby-day2-20261208/DPB07033.webp": {
+    "detail": "/images/bobby-optimized-20261211/db902af31e04f450-detail.webp",
+    "card": "/images/bobby-optimized-20261211/db902af31e04f450-card.webp"
+  },
+  "/images/bobby-mint-blush-hero-v2.png": {
+    "detail": "/images/bobby-optimized-20261211/6b98e51a9c80ee4a-detail.webp",
+    "card": "/images/bobby-optimized-20261211/6b98e51a9c80ee4a-card.webp"
+  }
+}
